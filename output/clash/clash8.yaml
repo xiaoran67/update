@@ -52,126 +52,8 @@ proxies:
     up: "20"
     down: "20"
     auth-str: dongtaiwang.com
-  - type: anytls
-    name: 🇹🇼_TW_台湾_IPV4
-    server: mfjh645drfj1dr6j5.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
-    tls: true
-    servername: px.ads.linkedin.com
-    sni: px.ads.linkedin.com
-    skip-cert-verify: true
-    client-fingerprint: chrome
-  - type: vless
-    name: 🇺🇸_US_美国_IPV4 (2)
-    server: 172.236.231.45
-    port: 443
-    uuid: 4c4f7955-3b05-4795-b3b7-6c83b7f82b0f
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: M6kLOIYA9IagUu0eiplnPZFObYVzTc4GfPyEqKQnZWQ
-      short-id: 8353867a
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇯🇵_JP_日本_IPV4
-    server: 139.162.91.224
-    port: 443
-    uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
-      short-id: e5b03494
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇯🇵_JP_日本_IPV4 (2)
-    server: 139.162.91.247
-    port: 443
-    uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-      short-id: 536d7739
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇯🇵_JP_日本_IPV4 (3)
-    server: 139.162.101.74
-    port: 443
-    uuid: 1e709d98-d4c3-45c1-bdcc-4268cf83eff8
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: jd8UNLpim43LVV-iEzIXlUgTVuvi9Pf7E0kgQb3o0CI
-      short-id: 7e1e09f4
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇺🇸_US_美国_IPV4 (3)
-    server: 172.235.51.71
-    port: 443
-    uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-      short-id: 4bf84b30
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
   - type: vless
     name: 🇸🇬_SG_新加坡_IPV4
-    server: 172.104.186.185
-    port: 443
-    uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-    tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-      short-id: b29516da
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇸🇬_SG_新加坡_IPV4 (2)
     server: 149.28.152.20
     port: 443
     uuid: e17ca473-bd02-4fe6-873f-5866d729b0a3
@@ -189,7 +71,7 @@ proxies:
       headers:
         Host: itunes.apple.com
   - type: vless
-    name: 🇸🇬_SG_新加坡_IPV4 (3)
+    name: 🇸🇬_SG_新加坡_IPV4 (2)
     server: 139.180.215.25
     port: 443
     uuid: bbc20d3e-0391-48f1-ad72-90a6802f728e
@@ -207,36 +89,72 @@ proxies:
       headers:
         Host: itunes.apple.com
   - type: vless
-    name: 🇯🇵_JP_日本_IPV4 (4)
-    server: 172.238.18.103
+    name: 🇸🇬_SG_新加坡_IPV4 (3)
+    server: 172.104.48.194
     port: 443
-    uuid: f4a4498a-c02f-4862-93ae-8f495c9cd2c0
+    uuid: a28d0884-193d-4591-aa64-8638ba1481ce
     tls: true
     servername: itunes.apple.com
     sni: itunes.apple.com
     skip-cert-verify: false
     client-fingerprint: chrome
     reality-opts:
-      public-key: BDt3yJpYIovC6b1iJF2h8qH4LfQAoSC0u3iVa0cFeSM
-      short-id: 6ff775ae
+      public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
+      short-id: b0af872e
     network: ws
     ws-opts:
       path: /ws
       headers:
         Host: itunes.apple.com
   - type: vless
-    name: 🇯🇵_JP_日本_IPV4 (5)
-    server: 172.237.14.142
+    name: 🇸🇬_SG_新加坡_IPV4 (4)
+    server: 172.104.48.162
     port: 443
-    uuid: 323aa578-bddb-47ed-bdb6-5650ade5825c
+    uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
     tls: true
     servername: itunes.apple.com
     sni: itunes.apple.com
     skip-cert-verify: false
     client-fingerprint: chrome
     reality-opts:
-      public-key: UPeN2wAl3WQKsj-IchFF-81OnbhP1FQJ0EtcBFQn0Ak
-      short-id: 6093f81a
+      public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
+      short-id: 9360f0d0
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: itunes.apple.com
+  - type: vless
+    name: 🇯🇵_JP_日本_IPV4
+    server: 172.237.14.205
+    port: 443
+    uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
+    tls: true
+    servername: itunes.apple.com
+    sni: itunes.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
+      short-id: da26e5a2
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: itunes.apple.com
+  - type: vless
+    name: 🇯🇵_JP_日本_IPV4 (2)
+    server: 172.237.27.143
+    port: 443
+    uuid: f17019c8-b994-4913-b6f6-a443786349c9
+    tls: true
+    servername: itunes.apple.com
+    sni: itunes.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
+      short-id: 27bb3638
     network: ws
     ws-opts:
       path: /ws
@@ -249,32 +167,22 @@ proxy-groups:
       - ♻️ 自动选择
       - DIRECT
       - 🇺🇸_US_美国_IPV4
-      - 🇹🇼_TW_台湾_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4 (3)
-      - 🇺🇸_US_美国_IPV4 (3)
       - 🇸🇬_SG_新加坡_IPV4
       - 🇸🇬_SG_新加坡_IPV4 (2)
       - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇯🇵_JP_日本_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4 (5)
+      - 🇸🇬_SG_新加坡_IPV4 (4)
+      - 🇯🇵_JP_日本_IPV4
+      - 🇯🇵_JP_日本_IPV4 (2)
   - name: ♻️ 自动选择
     type: url-test
     proxies:
       - 🇺🇸_US_美国_IPV4
-      - 🇹🇼_TW_台湾_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4 (3)
-      - 🇺🇸_US_美国_IPV4 (3)
       - 🇸🇬_SG_新加坡_IPV4
       - 🇸🇬_SG_新加坡_IPV4 (2)
       - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇯🇵_JP_日本_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4 (5)
+      - 🇸🇬_SG_新加坡_IPV4 (4)
+      - 🇯🇵_JP_日本_IPV4
+      - 🇯🇵_JP_日本_IPV4 (2)
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -285,68 +193,48 @@ proxy-groups:
       - ♻️ 自动选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇹🇼_TW_台湾_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4 (3)
-      - 🇺🇸_US_美国_IPV4 (3)
       - 🇸🇬_SG_新加坡_IPV4
       - 🇸🇬_SG_新加坡_IPV4 (2)
       - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇯🇵_JP_日本_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4 (5)
+      - 🇸🇬_SG_新加坡_IPV4 (4)
+      - 🇯🇵_JP_日本_IPV4
+      - 🇯🇵_JP_日本_IPV4 (2)
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇹🇼_TW_台湾_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4 (3)
-      - 🇺🇸_US_美国_IPV4 (3)
       - 🇸🇬_SG_新加坡_IPV4
       - 🇸🇬_SG_新加坡_IPV4 (2)
       - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇯🇵_JP_日本_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4 (5)
+      - 🇸🇬_SG_新加坡_IPV4 (4)
+      - 🇯🇵_JP_日本_IPV4
+      - 🇯🇵_JP_日本_IPV4 (2)
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
       - 🇺🇸_US_美国_IPV4
-      - 🇹🇼_TW_台湾_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4 (3)
-      - 🇺🇸_US_美国_IPV4 (3)
       - 🇸🇬_SG_新加坡_IPV4
       - 🇸🇬_SG_新加坡_IPV4 (2)
       - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇯🇵_JP_日本_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4 (5)
+      - 🇸🇬_SG_新加坡_IPV4 (4)
+      - 🇯🇵_JP_日本_IPV4
+      - 🇯🇵_JP_日本_IPV4 (2)
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇹🇼_TW_台湾_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4 (3)
-      - 🇺🇸_US_美国_IPV4 (3)
       - 🇸🇬_SG_新加坡_IPV4
       - 🇸🇬_SG_新加坡_IPV4 (2)
       - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇯🇵_JP_日本_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4 (5)
+      - 🇸🇬_SG_新加坡_IPV4 (4)
+      - 🇯🇵_JP_日本_IPV4
+      - 🇯🇵_JP_日本_IPV4 (2)
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -370,17 +258,12 @@ proxy-groups:
       - 🎯 全球直连
       - ♻️ 自动选择
       - 🇺🇸_US_美国_IPV4
-      - 🇹🇼_TW_台湾_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
-      - 🇯🇵_JP_日本_IPV4 (3)
-      - 🇺🇸_US_美国_IPV4 (3)
       - 🇸🇬_SG_新加坡_IPV4
       - 🇸🇬_SG_新加坡_IPV4 (2)
       - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇯🇵_JP_日本_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4 (5)
+      - 🇸🇬_SG_新加坡_IPV4 (4)
+      - 🇯🇵_JP_日本_IPV4
+      - 🇯🇵_JP_日本_IPV4 (2)
 rule-providers:
   LocalAreaNetwork:
     type: http
