@@ -52,114 +52,106 @@ proxies:
     up: "20"
     down: "20"
     auth-str: dongtaiwang.com
-  - type: vless
-    name: 🇸🇬_SG_新加坡_IPV4
-    server: 149.28.152.20
+  - type: anytls
+    name: 🇹🇼_TW_台湾_IPV4
+    server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
-    uuid: e17ca473-bd02-4fe6-873f-5866d729b0a3
+    password: 0324fbc29561
     tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
+    servername: px.ads.linkedin.com
+    sni: px.ads.linkedin.com
+    skip-cert-verify: true
     client-fingerprint: chrome
-    reality-opts:
-      public-key: sli7AT0WEhYMVMARhHh-ZQMK7zHHn0cGsxw2gPhoBis
-      short-id: 107ff148
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇸🇬_SG_新加坡_IPV4 (2)
-    server: 139.180.215.25
+  - type: hysteria2
+    name: 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+    server: uk-tube-01.stre4m.net
+    port: 13337
+    password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+    tls: true
+    servername: mother-earth.fyi
+    sni: mother-earth.fyi
+    skip-cert-verify: true
+  - type: hysteria2
+    name: 🇫🇷_FR_法国_IPV6
+    server: 2001:bc8:32d7:17b::10
+    port: 22000
+    password: dongtaiwang.com
+    tls: true
+    servername: www.microsoft.com
+    sni: www.microsoft.com
+    skip-cert-verify: true
+    alpn:
+      - h3
+  - type: anytls
+    name: 🇭🇰_HK_香港_IPV4
+    server: 5641sdds.df6h451rh.xin
     port: 443
-    uuid: bbc20d3e-0391-48f1-ad72-90a6802f728e
+    password: 0324fbc29561
     tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
+    skip-cert-verify: true
     client-fingerprint: chrome
-    reality-opts:
-      public-key: ybu5pFdSV23WsnMNhbpa8TwV6TJd6NLZ6HX-ggww61A
-      short-id: 83f673ba
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇸🇬_SG_新加坡_IPV4 (3)
-    server: 172.104.48.194
+  - type: anytls
+    name: 🇹🇼_TW_台湾_IPV4 (2)
+    server: rtifgjdr.df6h451rh.xin
     port: 443
-    uuid: a28d0884-193d-4591-aa64-8638ba1481ce
+    password: 2902c46c8493
     tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-      short-id: b0af872e
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇸🇬_SG_新加坡_IPV4 (4)
-    server: 172.104.48.162
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+  - type: anytls
+    name: 🇭🇰_HK_香港_IPV4 (2)
+    server: ibsdsf.df6h451rh.xin
     port: 443
-    uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
+    password: 2902c46c8493
     tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-      short-id: 9360f0d0
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇯🇵_JP_日本_IPV4
-    server: 172.237.14.205
-    port: 443
-    uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: true
+  - type: hysteria
+    name: 🇺🇸_US_美国_IPV4 (2)
+    server: 137.175.82.41
+    port: 20022
+    password: dongtaiwang.com
     tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
-      short-id: da26e5a2
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
-  - type: vless
-    name: 🇯🇵_JP_日本_IPV4 (2)
-    server: 172.237.27.143
-    port: 443
-    uuid: f17019c8-b994-4913-b6f6-a443786349c9
+    servername: bing.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+      - h3
+    up: "11"
+    down: "55"
+    auth-str: dongtaiwang.com
+  - type: hysteria
+    name: 🇺🇸_US_美国_IPV4 (3)
+    server: 38.6.222.132
+    port: 11008
+    password: dongtaiwang.com
     tls: true
-    servername: itunes.apple.com
-    sni: itunes.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
-      short-id: 27bb3638
-    network: ws
-    ws-opts:
-      path: /ws
-      headers:
-        Host: itunes.apple.com
+    servername: bing.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+      - h3
+    up: "11"
+    down: "55"
+    auth-str: dongtaiwang.com
+  - type: hysteria
+    name: 🇺🇸_US_美国_IPV4 (4)
+    server: 38.6.222.131
+    port: 11008
+    password: dongtaiwang.com
+    tls: true
+    servername: bing.com
+    sni: bing.com
+    skip-cert-verify: true
+    alpn:
+      - h3
+    up: "11"
+    down: "55"
+    auth-str: dongtaiwang.com
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -167,22 +159,28 @@ proxy-groups:
       - ♻️ 自动选择
       - DIRECT
       - 🇺🇸_US_美国_IPV4
-      - 🇸🇬_SG_新加坡_IPV4
-      - 🇸🇬_SG_新加坡_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇸🇬_SG_新加坡_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
+      - 🇹🇼_TW_台湾_IPV4
+      - 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+      - 🇫🇷_FR_法国_IPV6
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (3)
+      - 🇺🇸_US_美国_IPV4 (4)
   - name: ♻️ 自动选择
     type: url-test
     proxies:
       - 🇺🇸_US_美国_IPV4
-      - 🇸🇬_SG_新加坡_IPV4
-      - 🇸🇬_SG_新加坡_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇸🇬_SG_新加坡_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
+      - 🇹🇼_TW_台湾_IPV4
+      - 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+      - 🇫🇷_FR_法国_IPV6
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (3)
+      - 🇺🇸_US_美国_IPV4 (4)
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -193,48 +191,60 @@ proxy-groups:
       - ♻️ 自动选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇸🇬_SG_新加坡_IPV4
-      - 🇸🇬_SG_新加坡_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇸🇬_SG_新加坡_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
+      - 🇹🇼_TW_台湾_IPV4
+      - 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+      - 🇫🇷_FR_法国_IPV6
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (3)
+      - 🇺🇸_US_美国_IPV4 (4)
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇸🇬_SG_新加坡_IPV4
-      - 🇸🇬_SG_新加坡_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇸🇬_SG_新加坡_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
+      - 🇹🇼_TW_台湾_IPV4
+      - 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+      - 🇫🇷_FR_法国_IPV6
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (3)
+      - 🇺🇸_US_美国_IPV4 (4)
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
       - 🇺🇸_US_美国_IPV4
-      - 🇸🇬_SG_新加坡_IPV4
-      - 🇸🇬_SG_新加坡_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇸🇬_SG_新加坡_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
+      - 🇹🇼_TW_台湾_IPV4
+      - 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+      - 🇫🇷_FR_法国_IPV6
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (3)
+      - 🇺🇸_US_美国_IPV4 (4)
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇸🇬_SG_新加坡_IPV4
-      - 🇸🇬_SG_新加坡_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇸🇬_SG_新加坡_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
+      - 🇹🇼_TW_台湾_IPV4
+      - 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+      - 🇫🇷_FR_法国_IPV6
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (3)
+      - 🇺🇸_US_美国_IPV4 (4)
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -258,12 +268,15 @@ proxy-groups:
       - 🎯 全球直连
       - ♻️ 自动选择
       - 🇺🇸_US_美国_IPV4
-      - 🇸🇬_SG_新加坡_IPV4
-      - 🇸🇬_SG_新加坡_IPV4 (2)
-      - 🇸🇬_SG_新加坡_IPV4 (3)
-      - 🇸🇬_SG_新加坡_IPV4 (4)
-      - 🇯🇵_JP_日本_IPV4
-      - 🇯🇵_JP_日本_IPV4 (2)
+      - 🇹🇼_TW_台湾_IPV4
+      - 🇦🇪_AE_阿拉伯联合酋长国->🇩🇪_DE_德国_IPV4
+      - 🇫🇷_FR_法国_IPV6
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (3)
+      - 🇺🇸_US_美国_IPV4 (4)
 rule-providers:
   LocalAreaNetwork:
     type: http
