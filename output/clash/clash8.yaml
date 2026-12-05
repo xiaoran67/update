@@ -38,30 +38,8 @@ dns:
     - https://1.1.1.1/dns-query
     - https://1.0.0.1/dns-query
 proxies:
-  - type: tuic
-    name: 🇺🇸_US_美国_IPV4
-    server: quick2.634570.xyz
-    port: 33556
-    uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-    password: alvin9999.com
-    tls: true
-    servername: quick2.634570.xyz
-    sni: quick2.634570.xyz
-    skip-cert-verify: false
-    alpn:
-      - h3
-    congestion-controller: cubic
-    udp-relay-mode: native
-  - type: ss
-    name: 🇩🇪_DE_德国_IPV4
-    server: 47.254.149.88
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
-    tls: false
-    skip-cert-verify: false
   - type: hysteria
-    name: 🇺🇸_US_美国_IPV4 (2)
+    name: 🇺🇸_US_美国_IPV4
     server: 137.175.82.42
     port: 20022
     password: dongtaiwang.com
@@ -123,7 +101,7 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
   - type: hysteria
-    name: 🇺🇸_US_美国_IPV4 (3)
+    name: 🇺🇸_US_美国_IPV4 (2)
     server: 137.175.82.41
     port: 20022
     password: dongtaiwang.com
@@ -137,7 +115,7 @@ proxies:
     down: "55"
     auth-str: dongtaiwang.com
   - type: hysteria
-    name: 🇺🇸_US_美国_IPV4 (4)
+    name: 🇺🇸_US_美国_IPV4 (3)
     server: 38.6.222.132
     port: 11008
     password: dongtaiwang.com
@@ -151,7 +129,7 @@ proxies:
     down: "55"
     auth-str: dongtaiwang.com
   - type: hysteria
-    name: 🇺🇸_US_美国_IPV4 (5)
+    name: 🇺🇸_US_美国_IPV4 (4)
     server: 38.6.222.131
     port: 11008
     password: dongtaiwang.com
@@ -210,7 +188,7 @@ proxies:
       headers:
         Host: guanwang.awsno.com
   - type: vmess
-    name: 🇺🇸_US_美国_IPV4 (6)
+    name: 🇺🇸_US_美国_IPV4 (5)
     server: 104.18.42.163
     port: 443
     uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
@@ -240,6 +218,22 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
+  - type: vmess
+    name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+    server: 172.67.190.164
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    cipher: auto
+    alterId: 0
+    tls: true
+    servername: guanwang.awsno.com
+    sni: guanwang.awsno.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
   - type: anytls
     name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
     server: sdf65h46wr.df6h451rh.xin
@@ -259,7 +253,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 🇮🇹_IT_意大利_IPV4 (2)
-    server: 202.50.253.36
+    server: 202.50.253.18
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -267,14 +261,6 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 🇮🇹_IT_意大利_IPV4 (3)
-    server: 202.50.253.63
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 🇮🇹_IT_意大利_IPV4 (4)
     server: 202.50.253.54
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -282,7 +268,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: 🇮🇹_IT_意大利_IPV4 (5)
+    name: 🇮🇹_IT_意大利_IPV4 (4)
     server: 202.50.253.45
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -290,7 +276,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: 🇮🇹_IT_意大利_IPV4 (6)
+    name: 🇮🇹_IT_意大利_IPV4 (5)
     server: 202.50.253.99
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -298,15 +284,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: 🇮🇹_IT_意大利_IPV4 (7)
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 🇮🇹_IT_意大利_IPV4 (8)
+    name: 🇮🇹_IT_意大利_IPV4 (6)
     server: 202.50.253.72
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -320,21 +298,20 @@ proxy-groups:
       - ♻️ 自动选择
       - DIRECT
       - 🇺🇸_US_美国_IPV4
-      - 🇩🇪_DE_德国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
       - 🇹🇼_TW_台湾_IPV4
       - 🇹🇼_TW_台湾_IPV4 (2)
       - 🇭🇰_HK_香港_IPV4
       - 🇹🇼_TW_台湾_IPV4 (3)
       - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
       - 🇺🇸_US_美国_IPV4 (3)
       - 🇺🇸_US_美国_IPV4 (4)
-      - 🇺🇸_US_美国_IPV4 (5)
       - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
       - 🇫🇷_FR_法国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-      - 🇺🇸_US_美国_IPV4 (6)
+      - 🇺🇸_US_美国_IPV4 (5)
       - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
       - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
@@ -342,27 +319,24 @@ proxy-groups:
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
       - 🇮🇹_IT_意大利_IPV4 (6)
-      - 🇮🇹_IT_意大利_IPV4 (7)
-      - 🇮🇹_IT_意大利_IPV4 (8)
   - name: ♻️ 自动选择
     type: url-test
     proxies:
       - 🇺🇸_US_美国_IPV4
-      - 🇩🇪_DE_德国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
       - 🇹🇼_TW_台湾_IPV4
       - 🇹🇼_TW_台湾_IPV4 (2)
       - 🇭🇰_HK_香港_IPV4
       - 🇹🇼_TW_台湾_IPV4 (3)
       - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
       - 🇺🇸_US_美国_IPV4 (3)
       - 🇺🇸_US_美国_IPV4 (4)
-      - 🇺🇸_US_美国_IPV4 (5)
       - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
       - 🇫🇷_FR_法国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-      - 🇺🇸_US_美国_IPV4 (6)
+      - 🇺🇸_US_美国_IPV4 (5)
       - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
       - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
@@ -370,8 +344,6 @@ proxy-groups:
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
       - 🇮🇹_IT_意大利_IPV4 (6)
-      - 🇮🇹_IT_意大利_IPV4 (7)
-      - 🇮🇹_IT_意大利_IPV4 (8)
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -382,21 +354,20 @@ proxy-groups:
       - ♻️ 自动选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇩🇪_DE_德国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
       - 🇹🇼_TW_台湾_IPV4
       - 🇹🇼_TW_台湾_IPV4 (2)
       - 🇭🇰_HK_香港_IPV4
       - 🇹🇼_TW_台湾_IPV4 (3)
       - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
       - 🇺🇸_US_美国_IPV4 (3)
       - 🇺🇸_US_美国_IPV4 (4)
-      - 🇺🇸_US_美国_IPV4 (5)
       - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
       - 🇫🇷_FR_法国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-      - 🇺🇸_US_美国_IPV4 (6)
+      - 🇺🇸_US_美国_IPV4 (5)
       - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
       - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
@@ -404,29 +375,26 @@ proxy-groups:
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
       - 🇮🇹_IT_意大利_IPV4 (6)
-      - 🇮🇹_IT_意大利_IPV4 (7)
-      - 🇮🇹_IT_意大利_IPV4 (8)
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇩🇪_DE_德国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
       - 🇹🇼_TW_台湾_IPV4
       - 🇹🇼_TW_台湾_IPV4 (2)
       - 🇭🇰_HK_香港_IPV4
       - 🇹🇼_TW_台湾_IPV4 (3)
       - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
       - 🇺🇸_US_美国_IPV4 (3)
       - 🇺🇸_US_美国_IPV4 (4)
-      - 🇺🇸_US_美国_IPV4 (5)
       - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
       - 🇫🇷_FR_法国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-      - 🇺🇸_US_美国_IPV4 (6)
+      - 🇺🇸_US_美国_IPV4 (5)
       - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
       - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
@@ -434,29 +402,26 @@ proxy-groups:
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
       - 🇮🇹_IT_意大利_IPV4 (6)
-      - 🇮🇹_IT_意大利_IPV4 (7)
-      - 🇮🇹_IT_意大利_IPV4 (8)
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
       - 🇺🇸_US_美国_IPV4
-      - 🇩🇪_DE_德国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
       - 🇹🇼_TW_台湾_IPV4
       - 🇹🇼_TW_台湾_IPV4 (2)
       - 🇭🇰_HK_香港_IPV4
       - 🇹🇼_TW_台湾_IPV4 (3)
       - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
       - 🇺🇸_US_美国_IPV4 (3)
       - 🇺🇸_US_美国_IPV4 (4)
-      - 🇺🇸_US_美国_IPV4 (5)
       - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
       - 🇫🇷_FR_法国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-      - 🇺🇸_US_美国_IPV4 (6)
+      - 🇺🇸_US_美国_IPV4 (5)
       - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
       - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
@@ -464,29 +429,26 @@ proxy-groups:
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
       - 🇮🇹_IT_意大利_IPV4 (6)
-      - 🇮🇹_IT_意大利_IPV4 (7)
-      - 🇮🇹_IT_意大利_IPV4 (8)
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇺🇸_US_美国_IPV4
-      - 🇩🇪_DE_德国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
       - 🇹🇼_TW_台湾_IPV4
       - 🇹🇼_TW_台湾_IPV4 (2)
       - 🇭🇰_HK_香港_IPV4
       - 🇹🇼_TW_台湾_IPV4 (3)
       - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
       - 🇺🇸_US_美国_IPV4 (3)
       - 🇺🇸_US_美国_IPV4 (4)
-      - 🇺🇸_US_美国_IPV4 (5)
       - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
       - 🇫🇷_FR_法国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-      - 🇺🇸_US_美国_IPV4 (6)
+      - 🇺🇸_US_美国_IPV4 (5)
       - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
       - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
@@ -494,8 +456,6 @@ proxy-groups:
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
       - 🇮🇹_IT_意大利_IPV4 (6)
-      - 🇮🇹_IT_意大利_IPV4 (7)
-      - 🇮🇹_IT_意大利_IPV4 (8)
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -519,21 +479,20 @@ proxy-groups:
       - 🎯 全球直连
       - ♻️ 自动选择
       - 🇺🇸_US_美国_IPV4
-      - 🇩🇪_DE_德国_IPV4
-      - 🇺🇸_US_美国_IPV4 (2)
       - 🇹🇼_TW_台湾_IPV4
       - 🇹🇼_TW_台湾_IPV4 (2)
       - 🇭🇰_HK_香港_IPV4
       - 🇹🇼_TW_台湾_IPV4 (3)
       - 🇭🇰_HK_香港_IPV4 (2)
+      - 🇺🇸_US_美国_IPV4 (2)
       - 🇺🇸_US_美国_IPV4 (3)
       - 🇺🇸_US_美国_IPV4 (4)
-      - 🇺🇸_US_美国_IPV4 (5)
       - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
       - 🇫🇷_FR_法国_IPV4
       - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-      - 🇺🇸_US_美国_IPV4 (6)
+      - 🇺🇸_US_美国_IPV4 (5)
       - "@DeltaKroneckerGithub_3021_IPV4"
+      - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
       - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
       - 🇮🇹_IT_意大利_IPV4
       - 🇮🇹_IT_意大利_IPV4 (2)
@@ -541,8 +500,6 @@ proxy-groups:
       - 🇮🇹_IT_意大利_IPV4 (4)
       - 🇮🇹_IT_意大利_IPV4 (5)
       - 🇮🇹_IT_意大利_IPV4 (6)
-      - 🇮🇹_IT_意大利_IPV4 (7)
-      - 🇮🇹_IT_意大利_IPV4 (8)
 rule-providers:
   LocalAreaNetwork:
     type: http
