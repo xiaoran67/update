@@ -2,7 +2,7 @@
 ####################################
 # 创建者: https://github.com/ts-sf/fly
 # 客户端: Clash
-# 创建时间: 2026-12-16 12:13:53
+# 创建时间: 2026-12-17 14:14:49
 # 使用模版: V2RaySE 默认模版
 # 节点数量：200
 ####################################
@@ -12,206 +12,206 @@ allow-lan: true
 log-level: info
 external-controller: 0.0.0.0:9090
 proxies:
-  - {"name":"US 1.2MB/s","type":"vmess","server":"188.114.99.137","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知","type":"vmess","server":"95.182.96.13","port":57788,"cipher":"auto","uuid":"b2eaad2b-ccce-4cf0-86e0-0571ca7d0dbd","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知2","type":"vmess","server":"c3.www-fifaweb.com","port":6023,"cipher":"auto","uuid":"a2082db2-7e9e-1da9-0a3f-216bdc8dbfac","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US2","type":"vmess","server":"more678ij-production.up.railway.app","port":443,"cipher":"auto","uuid":"91c8ba1b-d0fe-4706-a958-2db8709931b2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/-eXWZC","headers":{"host":"more678ij-production.up.railway.app"}}}
-  - {"name":"未知3","type":"vmess","server":"netherland.zelnora.ir","port":15910,"cipher":"auto","uuid":"349f2e04-aff6-44a6-8763-f5e7b56974ae","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知4","type":"vmess","server":"65.109.178.91","port":8443,"cipher":"auto","uuid":"e845df14-639d-40ca-844e-32ccd83afb61","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知5","type":"vmess","server":"economic.ip-static.com","port":5009,"cipher":"auto","uuid":"8eadd43d-388c-4436-a9d7-c6a1c5fd9ddb","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知6","type":"vmess","server":"kk.seervexo.ir","port":1395,"cipher":"auto","uuid":"0b3be258-3456-444c-9ecb-2e77e62ef2e0","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"未知7","type":"vmess","server":"45.15.170.237","port":80,"cipher":"auto","uuid":"820d4b4f-3357-4dc7-9381-6e5fd52b5f39","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess/","headers":{"host":"pelang.org"}}}
-  - {"name":"未知8","type":"vmess","server":"connecto4.kolman.com.de","port":8080,"cipher":"auto","uuid":"5190813e-35e1-45dc-b915-189ab4bf46bf","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
-  - {"name":"未知9","type":"vmess","server":"join.melodyfreenet2.shop","port":443,"cipher":"auto","uuid":"50ef0b23-f14b-459f-97aa-d0f346189d2a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/mail/"}}
-  - {"name":"US3","type":"vmess","server":"104.24.0.1","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws"}}
-  - {"name":"未知10","type":"vmess","server":"64.188.82.159","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知11","type":"vmess","server":"vip.seervexo.ir","port":5698,"cipher":"auto","uuid":"6573d372-0bc0-4aae-8636-58f6a1ea07cf","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"未知12","type":"vmess","server":"206.1.101.206","port":43283,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US4","type":"vmess","server":"star.starnick2031.ir","port":28997,"cipher":"auto","uuid":"e3c74528-9598-43e8-8185-fdab71ca0a9a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知13","type":"vmess","server":"y.telewebion.ir.varzesh3.com.de","port":80,"cipher":"auto","uuid":"524646b7-fe8f-42ee-8b73-e1ccc6855773","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知14","type":"vmess","server":"lito.1.povrak.ir","port":51401,"cipher":"auto","uuid":"29c6f854-2068-4899-8d68-7a5f0ffb92d1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US5","type":"vmess","server":"web-production-0392e.up.railway.app","port":443,"cipher":"auto","uuid":"e4ea74dd-2663-43a1-b843-14443cf70ddb","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vm-ws","headers":{"host":"web-production-0392e.up.railway.app"}}}
-  - {"name":"未知15","type":"vmess","server":"90.127.143.135","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知16","type":"vmess","server":"BDznVPKMo9RSXr1s.v.3dns.vip","port":443,"cipher":"auto","uuid":"5fb2939933564ae2bd1a6746f65c6f0c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"BDznVPKMo9RSXr1s.v.3dns.vip"}}}
-  - {"name":"未知17","type":"vmess","server":"elma.ns.cloudflare.com","port":2087,"cipher":"auto","uuid":"2a3263e2-891c-4446-b474-a8c63acb6e25","alterId":0,"tls":true,"skip-cert-verify":true,"network":"grpc"}
-  - {"name":"未知18","type":"vmess","server":"5.75.192.206","port":15307,"cipher":"auto","uuid":"18c1c45d-95bf-435b-ae4c-7eb96f793af4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US6","type":"vmess","server":"104.21.15.251","port":443,"cipher":"auto","uuid":"ba1116e2-8c2f-4e3d-8e50-c954360cf970","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/truth","headers":{"host":"www.windowssearchtools.com"}}}
-  - {"name":"US7","type":"vmess","server":"re45h5adf54334532-production.up.railway.app","port":443,"cipher":"auto","uuid":"dcd8b979-fa32-49f6-89ff-84300a43ca4f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/gw/bc5aeca0-ea58-47cd-b716-0a4bd67680ec?ed=2560","headers":{"host":"re45h5adf54334532-production.up.railway.app"}}}
-  - {"name":"US8","type":"vmess","server":"rib9jxayoqjgn2kw.v.3dns.vip","port":443,"cipher":"auto","uuid":"9b31490d-190e-4ef1-af0a-7ccab3e7c3b5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"Rib9JXAYoqjGN2KW.v.3dns.vip"}}}
-  - {"name":"未知19","type":"vmess","server":"tun-1.veraspeed.ir","port":2002,"cipher":"auto","uuid":"8605b8dd-5b4c-4f2f-96c1-a01495cbc37e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知20","type":"vmess","server":"oDDJKX2OdVb0VnKF.v.3dns.vip","port":443,"cipher":"auto","uuid":"5fb2939933564ae2bd1a6746f65c6f0c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"oDDJKX2OdVb0VnKF.v.3dns.vip"}}}
-  - {"name":"HK","type":"vmess","server":"dee2309db4944c248b6d4372c6641e7b.oylfmxz.cn","port":443,"cipher":"auto","uuid":"d90e4077-bc7e-414d-a650-70bf1baae4d6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws"}
-  - {"name":"未知21","type":"vmess","server":"speed.jahancompany.sbs","port":443,"cipher":"auto","uuid":"e35a77bc-5a88-4f00-bc4e-1f9edd1d212c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知22","type":"vmess","server":"l4f8pb2mpz.apps.bot-hosting.cloud","port":443,"cipher":"auto","uuid":"032b0967-4f63-4026-9767-b568fbef0254","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/6pWWTU","headers":{"host":"l4f8pb2mpz.apps.bot-hosting.cloud"}}}
-  - {"name":"未知23","type":"vmess","server":"153.52.92.112","port":20505,"cipher":"auto","uuid":"dec4f1c6-64a7-43b2-8b2b-3071a7798db1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知24","type":"vmess","server":"3.72.50.236","port":1003,"cipher":"auto","uuid":"4cd183f8-99e6-43e5-a778-e5989fa5ac27","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知25","type":"vmess","server":"O3ZBhK3HTyKNltsS.v.3dns.vip","port":443,"cipher":"auto","uuid":"234a80412b4d44a3a8d8523cbfd58dc4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"O3ZBhK3HTyKNltsS.v.3dns.vip"}}}
-  - {"name":"未知26","type":"vmess","server":"188.114.96.3","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
-  - {"name":"未知27 500.0KB/s","type":"vmess","server":"45.131.4.255","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知28","type":"vmess","server":"phGp4YkSp9VKIe0t.v.3dns.vip","port":443,"cipher":"auto","uuid":"185229d401c34fc988127db14324c98b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"phGp4YkSp9VKIe0t.v.3dns.vip"}}}
-  - {"name":"未知29","type":"vmess","server":"13.140.90.123","port":41258,"cipher":"auto","uuid":"923eab63-8c92-45ac-a15c-4acc4a9f244f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知30","type":"vmess","server":"109.70.74.201","port":28382,"cipher":"auto","uuid":"09f0df6a-dea9-4a63-9192-0c9d5e0c9cd2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US9","type":"vmess","server":"mlnoydrettwe-production.up.railway.app","port":443,"cipher":"auto","uuid":"d162c6a8-ba2a-4112-bf21-b64f9cf15310","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/ru6xgp","headers":{"host":"mlnoydrettwe-production.up.railway.app"}}}
-  - {"name":"未知31","type":"vmess","server":"vmnl31-multi.multiserver-adelshoop.com","port":80,"cipher":"auto","uuid":"91917e63-75c3-4b9f-9721-ea0916919b49","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws"}
-  - {"name":"未知32 16.7MB/s","type":"vmess","server":"178.105.180.142","port":4443,"cipher":"auto","uuid":"b99e21ea-def6-4645-ae5b-a304f906f32b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知33","type":"vmess","server":"37.220.161.247","port":443,"cipher":"auto","uuid":"27653b37-603c-4c90-b1f5-25c4d23f8932","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-129.mirra.now"}}}
-  - {"name":"未知34","type":"vmess","server":"169.40.32.48","port":5071,"cipher":"auto","uuid":"f54e93d1-cd8e-434f-8122-4887e62c97f5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
-  - {"name":"未知35","type":"vmess","server":"46.8.100.213","port":443,"cipher":"auto","uuid":"cfd341d9-47d5-4dab-bb60-b588e643c778","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知36","type":"vmess","server":"206.1.101.206","port":30950,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知37","type":"vmess","server":"sareikela.com","port":443,"cipher":"auto","uuid":"03fcc618-b93d-6796-6aed-8a38c975d581","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/linkvws","headers":{"host":"sareikela.com"}}}
-  - {"name":"未知38","type":"vmess","server":"vvv2.seervexo.ir","port":6347,"cipher":"auto","uuid":"6573d372-0bc0-4aae-8636-58f6a1ea07cf","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"未知39","type":"vmess","server":"za-a-zzy.glnyhlgc.com","port":443,"cipher":"auto","uuid":"5583af50-f464-4df6-e2ef-34592311e5c6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/about/7678"}}
-  - {"name":"未知40","type":"vmess","server":"hkjcdn03.dorabbb.top","port":44805,"cipher":"auto","uuid":"1528295e-c497-43ac-a08d-c040662b9344","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知41","type":"vmess","server":"206.1.101.206","port":13829,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US10 1.1MB/s","type":"vmess","server":"104.18.37.116","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知42","type":"vmess","server":"178.95.176.16","port":2086,"cipher":"auto","uuid":"f6361af8-bb8f-4609-bf5d-3fc0f688f47b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US11 131.9KB/s","type":"vmess","server":"104.18.19.2","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知43","type":"vmess","server":"109.70.74.130","port":57875,"cipher":"auto","uuid":"69aa90b8-bf6f-49b6-b19f-d53667572eb4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US12","type":"vmess","server":"67.21.85.229","port":443,"cipher":"auto","uuid":"598395e6-f4e3-46fa-ba85-0a8e48c9d677","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/graphql","headers":{"host":"cg1c04.waimaojd.com"}}}
-  - {"name":"US13","type":"vmess","server":"mind-achieve-possession-resource.trycloudflare.com","port":443,"cipher":"auto","uuid":"2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm","headers":{"host":"mind-achieve-possession-resource.trycloudflare.com"}}}
-  - {"name":"未知44","type":"vmess","server":"91.216.217.181","port":443,"cipher":"auto","uuid":"db392ddc-5ac9-459b-9ce3-6f6dc87b650e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知45","type":"vmess","server":"kish.ir","port":2052,"cipher":"auto","uuid":"564a7098-9031-4cab-af38-b7f00e5da147","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"rt.orvexa.ir"}}}
-  - {"name":"US14","type":"vmess","server":"104.17.26.211","port":443,"cipher":"auto","uuid":"c08d2444-cc3c-43ad-9a41-f5ea60f99293","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wonbill","headers":{"host":"wonbill.1565995.xyz"}}}
-  - {"name":"未知46","type":"vmess","server":"168.100.9.81","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知47","type":"vmess","server":"178.105.210.96","port":80,"cipher":"auto","uuid":"78fb1a62-b276-4a13-ab57-f2b87d0f37a5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知48","type":"vmess","server":"91.107.253.58","port":2083,"cipher":"auto","uuid":"43b1a9c1-00b8-4b0d-b77d-c52a8fb38e65","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US15","type":"vmess","server":"US032022.ssgreen.org","port":443,"cipher":"auto","uuid":"4a80e9ff-ea58-4ac9-83c7-021190383d9a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes"}}
-  - {"name":"未知49","type":"vmess","server":"167.150.100.81","port":53267,"cipher":"auto","uuid":"0a4e5d12-f804-4991-a3bf-e45dbfcb1201","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/gx5hemjvd8"}}
-  - {"name":"US16","type":"vmess","server":"cdnjs.com","port":443,"cipher":"auto","uuid":"6b880b07-e952-4c0b-b4a3-6c9ac4cf9d3f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/QvtvPdDXXIlSdZMqnuxG","headers":{"host":"hdfy1c3.iraniancpi.uk"}}}
-  - {"name":"US17","type":"vmess","server":"cf.090227.xyz","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"vmess.lbw666.dpdns.org"}}}
-  - {"name":"未知50","type":"vmess","server":"filimiofilmnetyoutube.iranfreemarz.com","port":1110,"cipher":"auto","uuid":"5b392ff2-4fe3-4057-aadc-715238b3966a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知51","type":"vmess","server":"194.32.213.2","port":49951,"cipher":"auto","uuid":"a68a9f14-4075-4b50-8ee0-3820442d789a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知52","type":"vmess","server":"4.182.7.0","port":8081,"cipher":"auto","uuid":"ec65b970-dce5-4ff1-9ec4-95ea0b01b15c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知53","type":"vmess","server":"zula.ir","port":80,"cipher":"auto","uuid":"62aa5f80-0328-4004-a375-7f5a59df4022","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/T,E,L,E,G,R,A,M,X,V,2,R,A,Y","headers":{"host":"rubika.ir.google.com.xn--cr8haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.xn--cr8haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.apaspeedtest.netrat.com.eu.com.sde103.ir.xn--cr8haaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.xn--g28h.dns-dynamic.net."}}}
-  - {"name":"未知54","type":"vmess","server":"31.15.19.180","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知55","type":"vmess","server":"168.113.215.6","port":33736,"cipher":"auto","uuid":"1281acca-f21d-475c-bf04-eccbee7f8df2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess-ws"}}
-  - {"name":"US18","type":"vmess","server":"mo6t33-production.up.railway.app","port":443,"cipher":"auto","uuid":"df464e89-050b-4e30-92cd-ed208f6b90f8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/Nu1nMj","headers":{"host":"mo6t33-production.up.railway.app"}}}
-  - {"name":"未知56","type":"vmess","server":"vlesse.fsonwon.tech","port":8080,"cipher":"auto","uuid":"1100b632-d82f-4427-ae6b-608cbeb48d46","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess","headers":{"host":"vlesse.fsonwon.tech"}}}
-  - {"name":"未知57","type":"vmess","server":"yh1.freeh1.xyz","port":8080,"cipher":"auto","uuid":"ef8c954e-014f-4b36-8273-9b5086afab34","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"ef8c954e-014f-4b36-8273-9b5086afab34-vm","headers":{"host":"bibliographic-sword-sequence-advertisers.trycloudflare.com"}}}
-  - {"name":"未知58","type":"vmess","server":"cf.levikogjgfdd.ir","port":2053,"cipher":"auto","uuid":"9a1a05d9-69be-45d3-e326-c6621edf7b31","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/devm","headers":{"host":"deapp.jisuyun.top"}}}
-  - {"name":"未知59 30.6MB/s","type":"vmess","server":"134.195.196.211","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知60","type":"vmess","server":"185.19.33.68","port":52918,"cipher":"auto","uuid":"53ea140d-c891-4686-a485-43ae027af17f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知61","type":"vmess","server":"94.131.9.155","port":38854,"cipher":"auto","uuid":"00abfc28-d7d2-4787-f2a3-da1c2f38d7b8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US19","type":"vmess","server":"82.198.246.37","port":180,"cipher":"auto","uuid":"d13fc2f5-3e05-4795-81eb-44143a09e552","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知62","type":"vmess","server":"162.159.130.234","port":2083,"cipher":"auto","uuid":"ac251237-576f-40c8-a543-554960c958b1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/or3","headers":{"host":"or3.sfacg.uk"}}}
-  - {"name":"未知63","type":"vmess","server":"xgr.goldnshop.com","port":2083,"cipher":"auto","uuid":"beadd688-6285-4f0e-bb5e-d984570567a4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知64","type":"vmess","server":"dnsarm.szerofast.ir","port":3535,"cipher":"auto","uuid":"14b8aca8-c7cd-11f1-ad50-920007d7ced9","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知65","type":"vmess","server":"dashboard.bigshop.top","port":5385,"cipher":"auto","uuid":"85e100c2-ea9e-4f06-bfeb-4328a1d306a9","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知66","type":"vmess","server":"sabet3x2.blazevx.ir","port":42760,"cipher":"auto","uuid":"93d1b8f7-04da-4d8c-bfd9-7bf8961363e9","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知67","type":"vmess","server":"78.135.77.91","port":25020,"cipher":"auto","uuid":"Nitro_Skybot@","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"未知68","type":"vmess","server":"de2.pi10.ir","port":54102,"cipher":"auto","uuid":"113ae61b-d6da-4d08-9221-48595cb8436c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知69","type":"vmess","server":"US.1.diginoisb.ir","port":80,"cipher":"auto","uuid":"abf65df7-1456-49c5-a3a5-e07a260d7d32","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
-  - {"name":"🇳🇿NZ新西兰 22.2MB/s","type":"ss","server":"202.50.253.99","port":19999,"cipher":"aes-256-gcm","alterId":0,"tls":true,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","skip-cert-verify":true}
-  - {"name":"未知70","type":"vmess","server":"37.202.229.101","port":8880,"cipher":"auto","uuid":"564a7098-9031-4cab-af38-b7f00e5da147","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"37.202.229.101"}}}
-  - {"name":"未知71","type":"vmess","server":"82.152.197.167","port":20004,"cipher":"auto","uuid":"1c7b2d6c-ddd8-4944-9329-d0eb6eb64686","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知72","type":"vmess","server":"image.colorviolet.ir","port":4932,"cipher":"auto","uuid":"6b8dbc66-ea40-444a-b93d-cb20c008af10","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"HK2","type":"vmess","server":"47.83.207.148","port":443,"cipher":"auto","uuid":"f23bb427c1f94373876c2f43e9f790f3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"VAH4URdZL3jDX5r2.v.3dns.vip"}}}
-  - {"name":"US20","type":"vmess","server":"sparman-production-4426.up.railway.app","port":443,"cipher":"auto","uuid":"777cc639-7b19-4626-bde7-d301ae639c17","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/gw/4454ff2f-4af5-4cce-8f8c-bf74c57e8c74?ed=2560","headers":{"host":"sparman-production-4426.up.railway.app"}}}
-  - {"name":"未知73","type":"vmess","server":"112.132.215.108","port":50002,"cipher":"auto","uuid":"418048af-a293-4b99-9b0c-98ca3580dd24","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US21","type":"vmess","server":"38.99.82.160","port":22324,"cipher":"auto","uuid":"04621bae-ab36-11ec-b909-0242ac120002","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知74","type":"vmess","server":"f.khilei.com","port":443,"cipher":"auto","uuid":"03fcc618-b93d-6796-6aed-8a38c975d581","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/linkvws","headers":{"host":"f.khilei.com"}}}
-  - {"name":"未知75","type":"vmess","server":"188.114.96.19","port":80,"cipher":"auto","uuid":"c5965d47-45d6-45af-b619-3b2a6bf896a2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
-  - {"name":"US22","type":"vmess","server":"alman.asasin6.ir","port":110,"cipher":"","uuid":"4fcdbb54-17bf-41e2-8879-1d708a02cfdd","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US23 983.0KB/s","type":"vmess","server":"172.67.161.144","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知76","type":"vmess","server":"195.19.20.80","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知77","type":"vmess","server":"206.1.100.161","port":22369,"cipher":"auto","uuid":"b7feba46-9b15-4e99-935a-10093baf6739","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知78","type":"vmess","server":"87.120.106.63","port":2083,"cipher":"auto","uuid":"c8f010e8-413f-4661-a870-99e3153cbe9f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知79","type":"vmess","server":"153.56.230.20","port":443,"cipher":"auto","uuid":"Nitro_Skybot","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"未知80","type":"vmess","server":"85.90.217.42","port":22324,"cipher":"auto","uuid":"04621bae-ab36-11ec-b909-0242ac120002","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知81","type":"vmess","server":"germanyhetz.onlinernet.ir","port":443,"cipher":"auto","uuid":"11edc5c6-bd3f-48f5-ae44-7b61758f323b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"germanyhetz.onlinernet.ir"}}}
-  - {"name":"未知82","type":"vmess","server":"134.195.198.214","port":22324,"cipher":"auto","uuid":"04621bae-ab36-11ec-b909-0242ac120002","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US24","type":"vmess","server":"104.19.138.197","port":443,"cipher":"auto","uuid":"09bbac20-2c64-4af5-b116-6c8867f10227","alterId":0,"tls":true,"skip-cert-verify":true,"network":"xhttp"}
-  - {"name":"未知83","type":"vmess","server":"dl33.zavinoo.ir","port":5890,"cipher":"auto","uuid":"3438cf4f-da8c-4910-9577-651c3184f067","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US25","type":"vmess","server":"us-nohessss.privnet.store","port":10028,"cipher":"auto","uuid":"e7d4d923-c8f6-4b94-bf05-c5e07a83e2f6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知84","type":"vmess","server":"dashboard.aframall.top","port":5386,"cipher":"auto","uuid":"76cefcd7-6b53-4c65-ad29-1a92734fc968","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知85","type":"vmess","server":"206.1.101.206","port":44303,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US26","type":"vmess","server":"usjshp1.povrak.ir","port":37387,"cipher":"auto","uuid":"481074b2-ad8e-4c3f-bb75-b5d3b3d64559","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知86","type":"vmess","server":"vip.mygharehshop.ir","port":32899,"cipher":"auto","uuid":"ad155c7d-1be8-4105-b401-eb2ffb53e756","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"cdn.shop.mygharehshop.ir"}}}
-  - {"name":"未知87","type":"vmess","server":"64.188.106.254","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"US27","type":"vmess","server":"wto.org","port":443,"cipher":"auto","uuid":"4402f1b3-158d-4ea6-96c8-f8cced0bf9b6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"grpc"}
-  - {"name":"US28","type":"vmess","server":"vegatu3-production.up.railway.app","port":443,"cipher":"auto","uuid":"8771fca3-242d-4c68-9fe3-db8c5ab4c86b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vm/8771fca3-242d-4c68-9fe3-db8c5ab4c86b","headers":{"host":"vegatu3-production.up.railway.app"}}}
-  - {"name":"US29","type":"vmess","server":"sg-vm.5577472.xyz","port":443,"cipher":"auto","uuid":"367d1b1c-65b0-4b6c-a969-6eabc66e5824","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess-argo","headers":{"host":"sg-vm.5577472.xyz"}}}
-  - {"name":"未知88","type":"vmess","server":"64.188.97.153","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知89","type":"vmess","server":"6ernu3zmhsv7s95fm.lovebaipiao.net","port":80,"cipher":"auto","uuid":"8978b84c-6b95-4494-beb6-5246ec82e9ad","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"未知90","type":"vmess","server":"91.107.149.64","port":2083,"cipher":"auto","uuid":"90a8b839-feea-43a9-9554-9b4ad5ead3e2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知91","type":"vmess","server":"mnl2.qjcm.ir","port":2086,"cipher":"auto","uuid":"43c7c028-4309-41c8-99f2-0896766615f1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US30","type":"vmess","server":"165.227.65.158","port":8881,"cipher":"auto","uuid":"db5afae4-ac23-41a6-8378-f307a9a47436","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知92","type":"vmess","server":"176.9.199.190","port":443,"cipher":"auto","uuid":"6bb70a79-c55b-4180-89e3-fc29bfab6662","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知93","type":"vmess","server":"de.connfull.org","port":443,"cipher":"auto","uuid":"2131c089-4af5-4354-b01d-d833bbd06d0b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/connect"}}
-  - {"name":"未知94","type":"vmess","server":"jolyot.kimjo.ir","port":1718,"cipher":"auto","uuid":"65c3d100-782f-4828-ba57-c03e1929f2d2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知95","type":"vmess","server":"94.156.250.74","port":8080,"cipher":"auto","uuid":"3d791af7-b452-4eec-b150-836d09e1b7d2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"HK3","type":"vmess","server":"47.83.18.10","port":36968,"cipher":"auto","uuid":"176bf1dd-647f-4c09-892e-5f9223dc8617","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/arki?ed=2048"}}
-  - {"name":"未知96","type":"vmess","server":"de-nin.neninet.ir","port":31074,"cipher":"auto","uuid":"475e7934-442f-40c5-972b-12f6e0a5a05d","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知97","type":"vmess","server":"168.222.49.188","port":80,"cipher":"auto","uuid":"055de40d-c5d0-4064-b124-949ba284c3b4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US31","type":"vmess","server":"jp032010.ssgreen.org","port":443,"cipher":"auto","uuid":"c291f70e-2906-478c-aec0-a4a188c55f8f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes"}}
-  - {"name":"未知98","type":"vmess","server":"nsmartdns.ariprivateservice.ir","port":2317,"cipher":"auto","uuid":"3449e3d9-9871-4b6d-939c-1e8ebc830025","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US32","type":"vmess","server":"r627r8.vatilon.cc","port":10001,"cipher":"auto","uuid":"aec8e5e3-bb81-4b22-8802-0b88c54997b3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知99","type":"vmess","server":"static.melzumo.ir","port":8004,"cipher":"auto","uuid":"6f0afa58-e32e-444e-a745-1effd5dfc4a8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US33","type":"vmess","server":"uss-2.povrak.ir","port":50407,"cipher":"auto","uuid":"6df4f26a-258a-4a58-bf45-cb6091277e36","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US34","type":"vmess","server":"104.16.61.8","port":2083,"cipher":"auto","uuid":"05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/obdii.cfd/linkws","headers":{"host":"6ba6-sound-6ba6.siliy37818.workers.dev"}}}
-  - {"name":"US35","type":"vmess","server":"US032011.westmgreen.com","port":443,"cipher":"auto","uuid":"6375cb87-42e5-40ab-b381-204432dca7b5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes","headers":{"host":"US032011.westmgreen.com"}}}
-  - {"name":"未知100","type":"vmess","server":"uk01a.anyco.vip","port":443,"cipher":"auto","uuid":"9242ddb3-4b5c-451e-890a-7d7294a28f8f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ccLS/fsldse_192.m3u8","headers":{"host":"www.bing.com"}}}
-  - {"name":"未知101","type":"vmess","server":"vip.ginqiva.ir","port":5000,"cipher":"auto","uuid":"6649385c-b905-4972-b1cc-2b6c1f585c97","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US36","type":"vmess","server":"JP032005.ssgreen.org","port":443,"cipher":"auto","uuid":"41ad70cc-ce1f-43c9-8424-7c1d24d975ee","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes"}}
-  - {"name":"US37","type":"vmess","server":"104.18.42.163","port":443,"cipher":"auto","uuid":"6a89a215-22bf-4bd7-9642-b95b2e09583a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/hls/cctv5phd.m3u8"}}
-  - {"name":"未知102","type":"vmess","server":"13.140.90.123","port":27393,"cipher":"auto","uuid":"923eab63-8c92-45ac-a15c-4acc4a9f244f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US38","type":"vmess","server":"165.140.217.14","port":443,"cipher":"auto","uuid":"b65a2d69-5634-42a2-e4be-54e8a6176900","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US39 844.3KB/s","type":"vmess","server":"chatgpt.com","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知103","type":"vmess","server":"95.182.115.178","port":443,"cipher":"auto","uuid":"db753334-5fd1-472b-b3e0-458bc2189c58","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US40","type":"vmess","server":"108.186.180.148","port":2086,"cipher":"auto","uuid":"af24a0e4-f5a2-4b97-a678-992d45346147","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"af24a0e4-f5a2-4b97-a678-992d45346147-vm","headers":{"host":"www.bing.com"}}}
-  - {"name":"US41","type":"vmess","server":"bbtronmp-production.up.railway.app","port":443,"cipher":"auto","uuid":"fb4c238a-cdb1-4f3a-95d7-40776e80a3a7","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/vJTby2","headers":{"host":"bbtronmp-production.up.railway.app"}}}
-  - {"name":"未知104","type":"vmess","server":"216.106.187.60","port":22324,"cipher":"auto","uuid":"04621bae-ab36-11ec-b909-0242ac120002","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"TW","type":"vmess","server":"mdk.mdmekjll.best","port":80,"cipher":"auto","uuid":"6E571484-4166-4699-8F58-B34A1823691F","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/game/resources","headers":{"host":"mdk.mdmekjll.best"}}}
-  - {"name":"未知105","type":"vmess","server":"hong.1.povrak.ir","port":47014,"cipher":"auto","uuid":"29c6f854-2068-4899-8d68-7a5f0ffb92d1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知106","type":"vmess","server":"sefr.ishizaki.ir","port":9443,"cipher":"auto","uuid":"1e8aa5e5-78e1-41d0-9f33-cd04286b8a5c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"HK4","type":"vmess","server":"sellers-win-programmers-alloy.trycloudflare.com","port":443,"cipher":"auto","uuid":"2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm","headers":{"host":"sellers-win-programmers-alloy.trycloudflare.com"}}}
-  - {"name":"未知107","type":"vmess","server":"185.233.203.113","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知108","type":"vmess","server":"dashboard.anonydata.top","port":5384,"cipher":"auto","uuid":"44893e16-63b1-40ff-984e-88bc93507892","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US42","type":"vmess","server":"uk3-2.998998.best","port":443,"cipher":"auto","uuid":"5504eaa8-1395-402f-8e0e-75ecd762e627","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/serhrdftshg","headers":{"host":"server22.9966338.xyz"}}}
-  - {"name":"未知109","type":"vmess","server":"2.189.59.2","port":443,"cipher":"auto","uuid":"62aa5f80-0328-4004-a375-7f5a59df4022","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/Telegram/XV2ray","headers":{"host":"germany-linkws.pages.dev"}}}
-  - {"name":"US43","type":"vmess","server":"us032010.westmgreen.com","port":443,"cipher":"auto","uuid":"5f9cc47b-c792-40a0-8be7-3ea9ca3e07ce","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes"}}
-  - {"name":"US44","type":"vmess","server":"154.37.223.105","port":22926,"cipher":"auto","uuid":"1a8f32ce-387e-44fc-dde9-acb04f7613a6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知110","type":"vmess","server":"109.70.74.149","port":57402,"cipher":"auto","uuid":"180eb15d-186a-4fcd-8e4b-8d73b5bc2f19","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知111","type":"vmess","server":"95.217.27.161","port":22250,"cipher":"auto","uuid":"telegram-id-----MiMiTDL-----","alterId":0,"tls":true,"skip-cert-verify":true,"network":"xhttp"}
-  - {"name":"US45","type":"vmess","server":"flu-chubby-lifetime-pound.trycloudflare.com","port":443,"cipher":"auto","uuid":"2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm","headers":{"host":"flu-chubby-lifetime-pound.trycloudflare.com"}}}
-  - {"name":"HK5","type":"vmess","server":"lAvjM0D7aEf7bipP.v.3dns.vip","port":443,"cipher":"auto","uuid":"545a503ba94849b38105e6a0fbc493e8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"lAvjM0D7aEf7bipP.v.3dns.vip"}}}
-  - {"name":"未知112","type":"vmess","server":"V2r.seervexo.ir","port":1590,"cipher":"auto","uuid":"0b3be258-3456-444c-9ecb-2e77e62ef2e0","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知113","type":"vmess","server":"216.106.187.137","port":443,"cipher":"auto","uuid":"ee716238-0808-4db5-a6be-145dab475114","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/linkvws?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM","headers":{"host":"avgobeat.org"}}}
-  - {"name":"未知114","type":"vmess","server":"star.starnick2040.ir","port":11100,"cipher":"auto","uuid":"0c265dc4-2a66-452a-a0d7-d57ec165f006","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US46","type":"vmess","server":"zfd-hkv2.kunlun01dns.com","port":16115,"cipher":"auto","uuid":"0802ac03-7973-39ef-a019-ba02de6c01e1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US47 1.1MB/s","type":"vmess","server":"104.25.0.1","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知115","type":"vmess","server":"93.114.98.221","port":2083,"cipher":"auto","uuid":"552ca1e2-d1d4-4d9d-b0ea-9fabd287ad14","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知116","type":"vmess","server":"108.165.236.142","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"未知117","type":"vmess","server":"62.220.121.35","port":443,"cipher":"auto","uuid":"be1ae321-b91b-426e-8e4e-a2fb008e88b4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"HK6","type":"vmess","server":"8.217.230.196","port":9999,"cipher":"auto","uuid":"02dc4f5b-b87d-410d-b9d5-0c6f921d92f8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知118","type":"vmess","server":"arranged-samuel-cradle-hayes.trycloudflare.com","port":443,"cipher":"auto","uuid":"2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm","headers":{"host":"arranged-samuel-cradle-hayes.trycloudflare.com"}}}
-  - {"name":"US48","type":"vmess","server":"cubigatoro-production.up.railway.app","port":443,"cipher":"auto","uuid":"96eda25e-7f48-4647-ad8b-6f8b2fbe6e3b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/cbgtr-ws-2","headers":{"host":"cubigatoro-production.up.railway.app"}}}
-  - {"name":"US49 1.7MB/s","type":"vmess","server":"104.19.250.20","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
-  - {"name":"未知119","type":"vmess","server":"212.80.218.89","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
-  - {"name":"US50","type":"vmess","server":"districts-tunes-advocate-recognition.trycloudflare.com","port":443,"cipher":"auto","uuid":"2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm","headers":{"host":"districts-tunes-advocate-recognition.trycloudflare.com"}}}
-  - {"name":"未知120","type":"vmess","server":"netherland3.povrak.ir","port":10281,"cipher":"auto","uuid":"2840d623-4c46-4d47-812d-d0fcd418b2ac","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知121","type":"vmess","server":"13.140.95.151","port":46321,"cipher":"auto","uuid":"@Nitro_Skybot","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知122","type":"vmess","server":"161.248.30.3","port":20086,"cipher":"auto","uuid":"1006a928-2021-4a3b-beb5-d5853c6281c5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
-  - {"name":"未知123","type":"vmess","server":"20.193.153.19","port":15834,"cipher":"auto","uuid":"39a8c374-76b1-4e90-ab85-85cd9a42ded2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知124","type":"vmess","server":"36.139.117.41","port":50011,"cipher":"auto","uuid":"1235431b-b6b8-4add-bff4-a6d71bcc4d71","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"HK7","type":"vmess","server":"8.218.184.4","port":443,"cipher":"auto","uuid":"f23bb427c1f94373876c2f43e9f790f3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"NYcQg19zkwaCPM1B.v.3dns.vip"}}}
-  - {"name":"未知125","type":"vmess","server":"rma2.rmaaccshop.ir","port":12146,"cipher":"auto","uuid":"83c21735-22a2-4b90-8457-365a6e7fef15","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/rma","headers":{"host":"rma4.rmaaccshop.ir"}}}
-  - {"name":"未知126","type":"vmess","server":"94.237.124.252","port":443,"cipher":"auto","uuid":"3956b779-ff76-49e0-9076-9727a913eaa4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
-  - {"name":"未知127","type":"vmess","server":"leviko-ie6364.shopingggg.ir","port":59236,"cipher":"auto","uuid":"2387bfbc-10a6-4bd7-dc55-7cba954ce6e8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知128","type":"vmess","server":"vmnl30-multi.multiserver-adelshoop.com","port":80,"cipher":"auto","uuid":"91917e63-75c3-4b9f-9721-ea0916919b49","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws"}
-  - {"name":"未知129","type":"vmess","server":"a.baradiha.com","port":443,"cipher":"auto","uuid":"03fcc618-b93d-6796-6aed-8a38c975d581","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/linkvws","headers":{"host":"a.baradiha.com"}}}
-  - {"name":"未知130","type":"vmess","server":"91.107.147.12","port":11659,"cipher":"auto","uuid":"17d052b1-87cb-46f7-b6a9-886759b60aa8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知131","type":"vmess","server":"de2.lion-lion.ir","port":8853,"cipher":"auto","uuid":"31477bd9-a29c-490c-b29d-69328ec307f1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US51","type":"vmess","server":"us032014.ssgreen.org","port":443,"cipher":"auto","uuid":"4f3881c7-d833-4340-86b1-4756f94d84f6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes"}}
-  - {"name":"未知132","type":"vmess","server":"109.70.74.218","port":54673,"cipher":"auto","uuid":"d1fe71ce-e984-42a8-9144-cd10bfa09873","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"HK8","type":"vmess","server":"24864168545164.oylfmxz.cn","port":443,"cipher":"auto","uuid":"d90e4077-bc7e-414d-a650-70bf1baae4d6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"24864168545164.oylfmxz.cn"}}}
-  - {"name":"未知133","type":"vmess","server":"dashboard.greenstore.top","port":5389,"cipher":"auto","uuid":"d8ae9c20-06db-4dd1-83b1-87841d354ef1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"US52","type":"vmess","server":"198.2.224.117","port":52080,"cipher":"auto","uuid":"9be3c602-c743-4a19-98c2-c74d85ffc4c1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"HK9","type":"vmess","server":"654168416355441.oylfmxz.cn","port":443,"cipher":"auto","uuid":"d90e4077-bc7e-414d-a650-70bf1baae4d6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"654168416355441.oylfmxz.cn"}}}
-  - {"name":"未知134","type":"vmess","server":"esc.georkup.ir","port":2070,"cipher":"auto","uuid":"4d765598-33d4-4ef5-87d6-b3fa61918875","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知135","type":"vmess","server":"fin-5.povrak.ir","port":51401,"cipher":"auto","uuid":"06e769f1-96f8-4071-8910-b8f81b25d724","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"未知136","type":"vmess","server":"StreaMcORENODE8-aPilInkHub4-NetWeBGaTE.clOUdsYnC9.coM","port":443,"cipher":"auto","uuid":"dc598800-f4fa-46dd-abd4-218f1ba2f0b4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/mU5O3LNBc0Byn1BgoYh8","headers":{"host":"sTreamcoReNoDe8-APilInkHub4-nETWeBGaTE.cLOUdsYNc9.CoM"}}}
-  - {"name":"未知137","type":"vmess","server":"104.20.77.131","port":443,"cipher":"auto","uuid":"91a4ed1f-f693-4685-a6be-f0981d6f2613","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wss28885","headers":{"host":"tree.blanku.me"}}}
+  - {"name":"未知","type":"vmess","server":"36.133.79.17","port":50011,"cipher":"auto","uuid":"1b30f413-2865-4d40-9146-4207778718cd","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US","type":"vmess","server":"www.nextkyc.com","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"未知2","type":"vmess","server":"57.129.28.64","port":443,"cipher":"auto","uuid":"03fcc618-b93d-6796-6aed-8a38c975d581","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"linkvws","headers":{"host":"serkat.org"}}}
+  - {"name":"未知3","type":"vmess","server":"206.1.96.187","port":443,"cipher":"auto","uuid":"32c017e7-2fa6-4a43-98ef-b21bb63d92e6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US2","type":"vmess","server":"mot6fvb-production.up.railway.app","port":443,"cipher":"auto","uuid":"39020442-120b-417f-bb3f-4763f873b68d","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/8zfkVx","headers":{"host":"mot6fvb-production.up.railway.app"}}}
+  - {"name":"未知4 191.7KB/s","type":"vmess","server":"188.114.96.3","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"未知5","type":"vmess","server":"206.1.98.53","port":13625,"cipher":"auto","uuid":"Nitro_Skybot@","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
+  - {"name":"未知6","type":"vmess","server":"5.160.131.227","port":9022,"cipher":"auto","uuid":"11c9da87-198b-40d5-a83e-546e8c73a50e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知7","type":"vmess","server":"2.27.54.132","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
+  - {"name":"未知8","type":"vmess","server":"128.140.49.30","port":443,"cipher":"auto","uuid":"11edc5c6-bd3f-48f5-ae44-7b61758f323b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"germanyhetz.onlinernet.ir"}}}
+  - {"name":"未知9","type":"vmess","server":"210.138.37.53","port":443,"cipher":"auto","uuid":"f23bb427c1f94373876c2f43e9f790f3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"DrBKg16eGf3FZlM3.v.3dns.vip"}}}
+  - {"name":"未知10","type":"vmess","server":"8A5OFFA2irOGAb3A.v.3dns.vip","port":443,"cipher":"auto","uuid":"185229d401c34fc988127db14324c98b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"8A5OFFA2irOGAb3A.v.3dns.vip"}}}
+  - {"name":"未知11","type":"vmess","server":"LV.1.vpxpp.ir","port":2022,"cipher":"auto","uuid":"33d2f480-5068-441e-b799-0ff80944f0cf","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
+  - {"name":"未知12","type":"vmess","server":"206.1.98.53","port":24907,"cipher":"auto","uuid":"Nitro_Skybot","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
+  - {"name":"未知13","type":"vmess","server":"13.140.95.151","port":443,"cipher":"auto","uuid":"@Nitro_Skybot","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
+  - {"name":"未知14","type":"vmess","server":"5.57.38.36","port":3095,"cipher":"auto","uuid":"a0fe7ab4-b867-4209-ba83-15aba0b3bac4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知15","type":"vmess","server":"45.144.48.32","port":57891,"cipher":"auto","uuid":"80175880-e8fe-47cb-90a9-62b27807bd7c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US3","type":"vmess","server":"165.140.216.142","port":443,"cipher":"auto","uuid":"b65a2d69-5634-42a2-e4be-54e8a6176900","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US4","type":"vmess","server":"dklietestyui-production.up.railway.app","port":443,"cipher":"auto","uuid":"50de15cf-c737-42f1-bbe5-6ad3ab433a07","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/oBQ3uf","headers":{"host":"dklietestyui-production.up.railway.app"}}}
+  - {"name":"未知16","type":"vmess","server":"HXMarEzmv8TUfjNG.v.3dns.vip","port":443,"cipher":"auto","uuid":"c136b8f3095941b499dbb7078290a142","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"HXMarEzmv8TUfjNG.v.3dns.vip"}}}
+  - {"name":"US5","type":"vmess","server":"172.64.146.191","port":2083,"cipher":"auto","uuid":"ac251237-576f-40c8-a543-554960c958b1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/or3","headers":{"host":"or.521166.xyz"}}}
+  - {"name":"未知17","type":"vmess","server":"GR1-Public-IR.g2gstore.ir","port":9119,"cipher":"auto","uuid":"ae56511d-6b39-454b-847b-b711782d18cb","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知18","type":"vmess","server":"ir.yzcq.ir","port":2050,"cipher":"auto","uuid":"63ebb6ef-b52a-4321-8b71-e1b2f472abe3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知19","type":"vmess","server":"178.105.210.96","port":80,"cipher":"auto","uuid":"78fb1a62-b276-4a13-ab57-f2b87d0f37a5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知20","type":"vmess","server":"2.31.43.159","port":50407,"cipher":"auto","uuid":"d7b9fe42-6116-466e-b0b5-bd83ff827a91","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US6","type":"vmess","server":"news.zoom.us","port":8443,"cipher":"auto","uuid":"bd67fcd2-ec34-40a6-aac6-67731f2d7011","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"matrix.phonicsindia.mobi"}}}
+  - {"name":"未知21","type":"vmess","server":"seoul02.zgjok.com","port":443,"cipher":"auto","uuid":"1a1e5196-eab4-4772-9012-65c27f19a524","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"seoul02.zgjok.com"}}}
+  - {"name":"未知22","type":"vmess","server":"sevira.helpower.ir","port":31210,"cipher":"auto","uuid":"268484ea-7fd5-4758-a9c9-518876e81a01","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/spvm"}}
+  - {"name":"未知23","type":"vmess","server":"tr2.pi10.ir","port":13301,"cipher":"auto","uuid":"113ae61b-d6da-4d08-9221-48595cb8436c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知24","type":"vmess","server":"u.p.e.k.3.t.m.3.b.hk10-vm5.entry.v51124-1.qpon","port":13483,"cipher":"auto","uuid":"1b8cfa28-ff20-330a-8ed9-4da72d4c72ac","alterId":1,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"speedtest-bgp-01-10.entry-0.chinasnow.net"}}}
+  - {"name":"未知25","type":"vmess","server":"139.59.24.215","port":3389,"cipher":"auto","uuid":"9c050a86-d612-48f1-ec32-e573df08a1b7","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知26","type":"vmess","server":"185.137.223.71","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
+  - {"name":"未知27","type":"vmess","server":"94.156.170.102","port":110,"cipher":"auto","uuid":"8e9687fc-a3a7-414a-8676-8e2136797cfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知28","type":"vmess","server":"KioltSO6ytDGm0Ja.v.3dns.vip","port":443,"cipher":"auto","uuid":"185229d401c34fc988127db14324c98b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"KioltSO6ytDGm0Ja.v.3dns.vip"}}}
+  - {"name":"US7","type":"vmess","server":"104.16.32.14","port":443,"cipher":"auto","uuid":"03fcc618-b93d-6796-6aed-8a38c975d581","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"linkvws"}}
+  - {"name":"未知29","type":"vmess","server":"tun-1.veraspeed.ir","port":2001,"cipher":"auto","uuid":"8605b8dd-5b4c-4f2f-96c1-a01495cbc37e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知30","type":"vmess","server":"hong.1.povrak.ir","port":52364,"cipher":"auto","uuid":"29c6f854-2068-4899-8d68-7a5f0ffb92d1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知31","type":"vmess","server":"s1.connect.bloroxy.net","port":1132,"cipher":"aes-128-gcm","uuid":"6ef9dc71-c182-403c-a7f2-ab06dface2c7","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知32","type":"vmess","server":"fisgww.povrak.ir","port":58179,"cipher":"auto","uuid":"481074b2-ad8e-4c3f-bb75-b5d3b3d64559","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知33","type":"vmess","server":"206.1.101.206","port":24976,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知34","type":"vmess","server":"85.90.217.42","port":22324,"cipher":"auto","uuid":"04621bae-ab36-11ec-b909-0242ac120002","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知35","type":"vmess","server":"fi1.levikogjgfdd.ir","port":22324,"cipher":"auto","uuid":"04621bae-ab36-11ec-b909-0242ac120002","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知36","type":"vmess","server":"128.140.59.154","port":26073,"cipher":"auto","uuid":"a44f5539-2a8b-493c-8d42-d69c4ad13606","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知37","type":"vmess","server":"51.83.52.172","port":2085,"cipher":"auto","uuid":"2c72c667-093c-47a5-a108-493c93282b57","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知38","type":"vmess","server":"206.1.101.206","port":54277,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知39","type":"vmess","server":"login.datagrid.cl","port":2007,"cipher":"auto","uuid":"telegram-ID-conf0088","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
+  - {"name":"US8","type":"vmess","server":"US032023.ssgreen.org","port":443,"cipher":"auto","uuid":"dcf58754-8f3b-4249-847c-aede792f6110","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes","headers":{"host":"US032023.ssgreen.org"}}}
+  - {"name":"未知40","type":"vmess","server":"nll.qjcm.ir","port":2086,"cipher":"auto","uuid":"5ee10130-8810-44e1-bc3c-36a34ba9e121","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知41","type":"vmess","server":"178.63.211.100","port":443,"cipher":"auto","uuid":"b7f9331a-192d-4d4f-a287-9dadab923a32","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知42","type":"vmess","server":"191.96.94.50","port":27501,"cipher":"auto","uuid":"93842911-bc7f-47e9-a036-904d205b3d11","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知43","type":"vmess","server":"geforce-rtx.simproonline.biz.tr","port":285,"cipher":"auto","uuid":"3622fa34-2468-4335-be66-5befc20ddee0","alterId":0,"tls":true,"skip-cert-verify":true,"network":"xhttp"}
+  - {"name":"US9","type":"vmess","server":"142.93.68.147","port":8881,"cipher":"auto","uuid":"db5afae4-ac23-41a6-8378-f307a9a47436","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知44","type":"vmess","server":"216.128.176.166","port":28809,"cipher":"auto","uuid":"ebca559c-a4a1-4062-9453-6412d8ff5255","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ebca559c-a4a1-4062-9453-6412d8ff5255"}}
+  - {"name":"US10","type":"vmess","server":"moer67gv-production.up.railway.app","port":443,"cipher":"auto","uuid":"9d0bc215-a201-43af-a2bc-7a9db1899294","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/WigrBu","headers":{"host":"moer67gv-production.up.railway.app"}}}
+  - {"name":"未知45","type":"vmess","server":"netork.povrak.ir","port":37523,"cipher":"auto","uuid":"0f52641b-f84c-49dc-bc93-887bb292e6ac","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US11","type":"vmess","server":"openfpseerw-production.up.railway.app","port":443,"cipher":"auto","uuid":"eb0e604e-1aae-4f2f-9f06-f57b58bf8bc5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/WOHFH9","headers":{"host":"openfpseerw-production.up.railway.app"}}}
+  - {"name":"未知46","type":"vmess","server":"206.1.102.64","port":1777,"cipher":"auto","uuid":"75ceca7d-2bb0-4da7-a5c8-0555b9e95ae5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"grpc"}
+  - {"name":"未知47","type":"vmess","server":"102.177.189.101","port":443,"cipher":"auto","uuid":"8f74ec8a-971c-11ed-a8fc-0242ac120002","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/4fc128ce-4845-11f0-a948-6a75f667b472?ed=2365","headers":{"host":"4fc128ce-4845-11f0-a948-6a75f667b472.ShomaParvazRoYadetonNist-BypassIsHere.lat"}}}
+  - {"name":"未知48","type":"vmess","server":"188.121.120.86","port":41563,"cipher":"auto","uuid":"874a6b6d-d569-4b64-b9a6-32d594e61325","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"HK","type":"vmess","server":"47.86.107.119","port":443,"cipher":"auto","uuid":"f23bb427c1f94373876c2f43e9f790f3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"lcv8v9l7OyamxxfZ.v.3dns.vip"}}}
+  - {"name":"未知49","type":"vmess","server":"51.75.118.79","port":20230,"cipher":"auto","uuid":"de698ab0-709d-413f-b21f-a914e5e7c603","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/parham-confing-vmess?u=3YB85eBme2UP","headers":{"host":"51.75.118.79"}}}
+  - {"name":"未知50","type":"vmess","server":"de.connfull.org","port":2053,"cipher":"auto","uuid":"64f18876-ce22-4172-a596-d8c1be125e78","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知51","type":"vmess","server":"fapeng.org","port":443,"cipher":"auto","uuid":"03fcc618-b93d-6796-6aed-8a38c975d581","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"linkvws","headers":{"host":"fapeng.org"}}}
+  - {"name":"US12","type":"vmess","server":"mtndderwtede-production.up.railway.app","port":443,"cipher":"auto","uuid":"463ac4e8-bd3e-48b0-860f-3badc76fda14","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/P_HDMD","headers":{"host":"mtndderwtede-production.up.railway.app"}}}
+  - {"name":"未知52","type":"vmess","server":"185.204.171.3","port":442,"cipher":"auto","uuid":"d36f4d3c-07c0-4694-bde6-69643162f082","alterId":0,"tls":true,"skip-cert-verify":true,"network":"xhttp"}
+  - {"name":"US13","type":"vmess","server":"165.140.217.139","port":443,"cipher":"auto","uuid":"b65a2d69-5634-42a2-e4be-54e8a6176900","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知53","type":"vmess","server":"176.120.17.21","port":1015,"cipher":"auto","uuid":"358679fb-5d9f-4ac2-b0b2-47e6593a11d8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知54","type":"vmess","server":"212.135.211.242","port":443,"cipher":"auto","uuid":"1c3fb1c0-1204-49db-b842-f72d50f014c1","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/Sydney3","headers":{"host":"aus.lovehk.xyz"}}}
+  - {"name":"US14","type":"vmess","server":"74.211.102.179","port":20001,"cipher":"auto","uuid":"7f5f0705-3dfb-4f56-9657-c95cade2ba83","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"HK2","type":"vmess","server":"8.217.254.88","port":443,"cipher":"auto","uuid":"f23bb427c1f94373876c2f43e9f790f3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"2b9hwY8oCx7Q74NM.v.3dns.vip"}}}
+  - {"name":"未知55","type":"vmess","server":"195.177.255.233","port":41592,"cipher":"auto","uuid":"5fcb1ea3-c97f-436a-8fe5-373c2f9de92e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知56","type":"vmess","server":"91.107.255.181","port":28110,"cipher":"auto","uuid":"753fa7bf-b0be-4c2e-adbe-7e49977f1e3d","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US15","type":"vmess","server":"104.19.250.20","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"未知57","type":"vmess","server":"140.233.177.28","port":33506,"cipher":"auto","uuid":"2b3e907a-88b8-497b-8ff7-e73d889c5c19","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"HK3","type":"vmess","server":"91.149.236.46","port":20143,"cipher":"auto","uuid":"6785594d-31c8-48ff-c7ad-9f99c9483bf0","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知58","type":"vmess","server":"connecto4.kolman.com.de","port":8080,"cipher":"auto","uuid":"5190813e-35e1-45dc-b915-189ab4bf46bf","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
+  - {"name":"US16","type":"vmess","server":"heu83ujieiwoeu83j2ewjehuwehu8.dentiscan.ca","port":80,"cipher":"auto","uuid":"e2923bc6-8204-4768-98ea-379d48ea8a7a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/1awNzxRSwKsdkPVKP0ZQqlHjt10sp","headers":{"host":"heu83ujieiwoeu83j2ewjehuwehu8.dentiscan.ca"}}}
+  - {"name":"未知59","type":"vmess","server":"leviko-br0153.shopingggg.ir","port":1270,"cipher":"auto","uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知60","type":"vmess","server":"rma7.rmaaccshop.ir","port":12146,"cipher":"auto","uuid":"13f01a31-3f4c-42c6-8c38-b4b89819b63f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/rma","headers":{"host":"rma4.rmaaccshop.ir"}}}
+  - {"name":"未知61","type":"vmess","server":"206.1.99.36","port":41274,"cipher":"auto","uuid":"1c1c7dc2-6966-4171-979a-fbd569a15e34","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知62","type":"vmess","server":"test-tun.armtech.ir","port":443,"cipher":"auto","uuid":"c4e24fd0-2194-44f5-a058-69df3dc035a0","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"HK4","type":"vmess","server":"182.160.14.145","port":13080,"cipher":"auto","uuid":"3960f128-1163-40a3-8dd7-7c91176e14a5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"01.appleid.bf"}}}
+  - {"name":"未知63","type":"vmess","server":"zula.ir","port":443,"cipher":"auto","uuid":"950db6aa-4926-4616-816e-ec0312dcb87b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/linkws","headers":{"host":"jahfkjha.cfd"}}}
+  - {"name":"未知64","type":"vmess","server":"145.239.55.210","port":80,"cipher":"auto","uuid":"2bc80e77-9590-4ded-a48b-0eda493f611b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"google.whatsapp.snapp.torob.basalam.fortresshost.ir."}}}
+  - {"name":"US17","type":"vmess","server":"104.24.200.94","port":443,"cipher":"auto","uuid":"5504eaa8-1395-402f-8e0e-75ecd762e627","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/rthiugoyretdsuigg?ed=2560","headers":{"host":"server10.9966338.xyz"}}}
+  - {"name":"US18","type":"vmess","server":"stanngv2-production-20ea.up.railway.app","port":443,"cipher":"auto","uuid":"d71c0a7c-a781-4a6c-8ba2-2534de9551fb","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vm-ws","headers":{"host":"stanngv2-production-20ea.up.railway.app"}}}
+  - {"name":"未知65","type":"vmess","server":"sr-vip5.arwandping.com","port":8080,"cipher":"auto","uuid":"76ccb164-f941-4cc5-b0d4-a73eeac839b9","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知66","type":"vmess","server":"143.14.59.99","port":8080,"cipher":"auto","uuid":"4baf4472-4a18-449f-84c1-8bf0dcac97a4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知67","type":"vmess","server":"5.252.26.58","port":2083,"cipher":"aes-128-gcm","uuid":"fd44e2cb-a4f4-48b8-b0ca-4fb0c328445f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US19","type":"vmess","server":"107.167.6.111","port":443,"cipher":"auto","uuid":"332774e5-9371-48bb-b518-1fe56c7268da","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/graphql","headers":{"host":"cg1c02.waimaojd.com"}}}
+  - {"name":"US20","type":"vmess","server":"superjinx108-production.up.railway.app","port":443,"cipher":"auto","uuid":"9fb8561e-1967-4c6e-a00e-51c89e7b8ffe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/stream/6844f0bb-3ca0-4250-9339-0a7e5cf123d2?ed=2560","headers":{"host":"superjinx108-production.up.railway.app"}}}
+  - {"name":"未知68","type":"vmess","server":"c63.halrex.ir","port":827,"cipher":"auto","uuid":"0dea087c-b1ce-4d23-b773-b6dc09d639f3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
+  - {"name":"TW","type":"vmess","server":"103.160.180.26","port":22222,"cipher":"auto","uuid":"a5206a55-d5bd-41b9-92a5-bd27a90355ff","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知69 7.2MB/s","type":"vmess","server":"134.195.196.211","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知70","type":"vmess","server":"asiatun.roshdiran1.ir","port":4242,"cipher":"auto","uuid":"558fecaf-bea9-4bca-9e18-2f28240dd2df","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
+  - {"name":"未知71","type":"vmess","server":"195.26.26.7","port":26459,"cipher":"auto","uuid":"5e109cd6-e8b0-4957-a9bb-71aa68b56f6d","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知72","type":"vmess","server":"46.224.171.220","port":28111,"cipher":"auto","uuid":"38b27114-7714-4748-b488-3c49d4c7dcab","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知73","type":"vmess","server":"cdn-api.mrmtn.xyz","port":2020,"cipher":"auto","uuid":"29c4a3bd-9d8c-4ac3-b279-8b201560c227","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知74","type":"vmess","server":"s1.connect.labex.pro","port":1007,"cipher":"aes-128-gcm","uuid":"d4c556a2-3d61-4b1d-9550-d6d010ff1d3f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知75","type":"vmess","server":"136.243.83.105","port":46277,"cipher":"auto","uuid":"aa8a26cd-94f4-4f11-a3b3-48f30a127627","alterId":0,"tls":true,"skip-cert-verify":true,"network":"grpc"}
+  - {"name":"US21","type":"vmess","server":"exams-behavior-salaries-dance.trycloudflare.com","port":443,"cipher":"auto","uuid":"2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm","headers":{"host":"exams-behavior-salaries-dance.trycloudflare.com"}}}
+  - {"name":"未知76","type":"vmess","server":"joyfan.kimjo.ir","port":1720,"cipher":"auto","uuid":"fddf9204-9234-49ab-9688-df09f6d0609f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知77","type":"vmess","server":"YRwKyh6wttX2T9tp.v.3dns.vip","port":443,"cipher":"auto","uuid":"185229d401c34fc988127db14324c98b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"YRwKyh6wttX2T9tp.v.3dns.vip"}}}
+  - {"name":"未知78","type":"vmess","server":"185.19.33.102","port":30621,"cipher":"auto","uuid":"cb316949-07c2-4c49-b03c-4d4011b96c74","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知79","type":"vmess","server":"dl5.nanomt.ir","port":2082,"cipher":"auto","uuid":"c632f8b3-7943-483a-85f4-baec0a44fb82","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知80","type":"vmess","server":"economic.ip-static.com","port":5059,"cipher":"auto","uuid":"8eadd43d-388c-4436-a9d7-c6a1c5fd9ddb","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"HK5","type":"vmess","server":"38.207.164.31","port":26925,"cipher":"auto","uuid":"5840ab2d-ab59-4eb0-9dea-122d0fbbd2d9","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"cfhk.393930.xyz"}}}
+  - {"name":"未知81","type":"vmess","server":"95.182.95.244","port":56268,"cipher":"auto","uuid":"d7b9fe42-6116-466e-b0b5-bd83ff827a91","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知82","type":"vmess","server":"eeetst.aparatratinfo.ir","port":8443,"cipher":"auto","uuid":"4b89551a-7b7c-442b-b790-207e48229045","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知83","type":"vmess","server":"151.241.19.44","port":1270,"cipher":"auto","uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US22","type":"vmess","server":"172.66.0.1","port":443,"cipher":"auto","uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws"}}
+  - {"name":"US23","type":"vmess","server":"185.227.252.204","port":8080,"cipher":"auto","uuid":"3b8687aa-e824-4a29-a6f7-d21297545c3f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
+  - {"name":"US24","type":"vmess","server":"38.11.69.48","port":30004,"cipher":"auto","uuid":"418048af-a293-4b99-9b0c-98ca3580dd24","alterId":64,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/path/1698843555400","headers":{"host":"www.83761815.xyz"}}}
+  - {"name":"未知84","type":"vmess","server":"fdfgeskdherdjdf-njds_nsdj-msdj.istgahfilm.ir","port":2087,"cipher":"auto","uuid":"804335c7-198d-42d7-84c8-98b10cb3ebd6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
+  - {"name":"US25","type":"vmess","server":"165.140.217.30","port":443,"cipher":"auto","uuid":"b65a2d69-5634-42a2-e4be-54e8a6176900","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知85","type":"vmess","server":"Isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir","port":8080,"cipher":"auto","uuid":"1df60b27-cf63-4f5b-b948-c48889dfb7e8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"telewebion.ir"}}}
+  - {"name":"未知86","type":"vmess","server":"188.121.120.86","port":59064,"cipher":"auto","uuid":"874a6b6d-d569-4b64-b9a6-32d594e61325","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知87","type":"vmess","server":"linux.makuturkonline.ir","port":2087,"cipher":"auto","uuid":"e8c4193b-ad9b-4536-bc16-dc5ea6c49b48","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知88","type":"vmess","server":"mci.mosi.mosipro.ml","port":443,"cipher":"auto","uuid":"3f197280-7b21-4f39-b763-4bb004e8021f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/speedtest","headers":{"host":"Dusseldorf.kotick.site"}}}
+  - {"name":"未知89","type":"vmess","server":"economic.ip-static.com","port":5017,"cipher":"auto","uuid":"8eadd43d-388c-4436-a9d7-c6a1c5fd9ddb","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知90","type":"vmess","server":"140.83.51.161","port":25686,"cipher":"auto","uuid":"6733c357-ba11-4e9f-f00f-7d87f2776ff9","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/cctv13.m3u8","headers":{"host":"jp02.a0a.xyz"}}}
+  - {"name":"US26","type":"vmess","server":"jp4.998998.best","port":443,"cipher":"auto","uuid":"9c851606-9722-42fc-a1c1-175c3c82a7ae","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vvvvvvvvv","headers":{"host":"nat12.9966338.xyz"}}}
+  - {"name":"未知91","type":"vmess","server":"194.226.142.120","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
+  - {"name":"未知92","type":"vmess","server":"167.235.28.242","port":443,"cipher":"auto","uuid":"6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知93","type":"vmess","server":"167.235.70.202","port":443,"cipher":"auto","uuid":"7209d7ee-cfd0-46c0-a580-d92e2f0c801c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知94","type":"vmess","server":"mygptagent.org","port":443,"cipher":"auto","uuid":"03fcc618-b93d-6796-6aed-8a38c975d581","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/linkvws","headers":{"host":"mygptagent.org"}}}
+  - {"name":"未知95","type":"vmess","server":"206.1.101.206","port":54046,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知96","type":"vmess","server":"109.70.74.94","port":54738,"cipher":"auto","uuid":"23c23e75-4a68-48ec-89db-bc3d45fa0351","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知97","type":"vmess","server":"65.108.240.210","port":39018,"cipher":"auto","uuid":"77fb7a80-4724-4e33-9558-4f20c1634c5a","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知98","type":"vmess","server":"tun-1.veraspeed.ir","port":1001,"cipher":"auto","uuid":"8605b8dd-5b4c-4f2f-96c1-a01495cbc37e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知99","type":"vmess","server":"94.159.110.41","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
+  - {"name":"US27","type":"vmess","server":"us122202.ssgreen.org","port":443,"cipher":"auto","uuid":"224b4657-a076-4245-ad73-9b7e260fb2ec","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes"}}
+  - {"name":"未知100","type":"vmess","server":"45.89.52.114","port":13701,"cipher":"auto","uuid":"86a0c17d-1871-40e3-db65-2b9bf1a7650e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知101","type":"vmess","server":"62.220.121.35","port":443,"cipher":"auto","uuid":"be1ae321-b91b-426e-8e4e-a2fb008e88b4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US28","type":"vmess","server":"18.220.175.9","port":12809,"cipher":"auto","uuid":"59df3a1f-6195-48ea-9936-8812642e2457","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知102","type":"vmess","server":"37.143.131.229","port":8080,"cipher":"auto","uuid":"f8aac2be-4d3c-4fa3-9afb-89b6c7e14596","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知103","type":"vmess","server":"65.109.220.132","port":2086,"cipher":"auto","uuid":"bc81d53a-046e-49bd-bb82-ecf62ff5d357","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US29","type":"vmess","server":"143.42.7.63","port":8881,"cipher":"auto","uuid":"db5afae4-ac23-41a6-8378-f307a9a47436","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US30","type":"vmess","server":"172.111.36.123","port":1270,"cipher":"auto","uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知104","type":"vmess","server":"91.108.146.32","port":443,"cipher":"auto","uuid":"1fcf7664-a923-4a71-90f6-ff212fbb062e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US31","type":"vmess","server":"A.hector.a2pnc.ir","port":35913,"cipher":"auto","uuid":"9be96081-71a6-4639-a972-da84fc2c3e27","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"tr.mikhconnection.ir"}}}
+  - {"name":"未知105","type":"vmess","server":"hkjcdn03.dorabbb.top","port":44805,"cipher":"auto","uuid":"1528295e-c497-43ac-a08d-c040662b9344","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知106","type":"vmess","server":"irc.jahanstar.sbs","port":443,"cipher":"auto","uuid":"0fdcfc32-cfe6-4e72-8b99-4e11a4e88dfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知107","type":"vmess","server":"37.202.229.101","port":8880,"cipher":"auto","uuid":"564a7098-9031-4cab-af38-b7f00e5da147","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"37.202.229.101"}}}
+  - {"name":"未知108","type":"vmess","server":"fast.jahancloud.space","port":443,"cipher":"auto","uuid":"1c2fd464-98e2-4f01-a635-d39f97170e69","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US32","type":"vmess","server":"104.16.117.43","port":443,"cipher":"auto","uuid":"5504eaa8-1395-402f-8e0e-75ecd762e627","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/rthiugoyretdsuigg?ed=2560","headers":{"host":"server10.9966338.xyz"}}}
+  - {"name":"HK6","type":"vmess","server":"47.76.197.72","port":443,"cipher":"auto","uuid":"f23bb427c1f94373876c2f43e9f790f3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"m01c7b2z26dtqgee.v.3dns.vip"}}}
+  - {"name":"US33 39.1MB/s","type":"vmess","server":"84.17.41.2","port":18000,"cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知109","type":"vmess","server":"162.159.140.245","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"未知110","type":"vmess","server":"188.114.97.1","port":443,"cipher":"auto","uuid":"ba1116e2-8c2f-4e3d-8e50-c954360cf970","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/truth","headers":{"host":"www.windowssearchtools.com"}}}
+  - {"name":"未知111","type":"vmess","server":"139.28.240.68","port":2086,"cipher":"auto","uuid":"f6361af8-bb8f-4609-bf5d-3fc0f688f47b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US34 59.9KB/s","type":"vmess","server":"172.64.147.239","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"未知112","type":"vmess","server":"143.14.59.213","port":2052,"cipher":"auto","uuid":"246d9016-0e70-4df6-b2ae-43198837b84b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US35","type":"vmess","server":"167.88.62.124","port":22324,"cipher":"auto","uuid":"04621bae-ab36-11ec-b909-0242ac120002","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知113","type":"vmess","server":"128.140.109.232","port":80,"cipher":"auto","uuid":"05a178f9-e6ba-4006-93d7-3d980cdc3a76","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US36 66.3KB/s","type":"vmess","server":"172.67.84.174","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"未知114","type":"vmess","server":"185.232.204.222","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
+  - {"name":"未知115","type":"vmess","server":"185.233.203.113","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
+  - {"name":"US37","type":"vmess","server":"38.95.119.243","port":52008,"cipher":"auto","uuid":"5d7acc8e-f539-44e0-d255-41fc14cfc877","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/"}}
+  - {"name":"未知116","type":"vmess","server":"91.107.139.186","port":51459,"cipher":"auto","uuid":"500cdc83-b189-4d79-b06b-139c7972a57f","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知117","type":"vmess","server":"94.184.18.130","port":44580,"cipher":"auto","uuid":"45dc5086-f30d-4b34-aac4-612c074243c8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知118","type":"vmess","server":"cf.iepl1.me","port":443,"cipher":"auto","uuid":"3960f128-1163-40a3-8dd7-7c91176e14a5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws?ed=2048","headers":{"host":"01.appleid.bf"}}}
+  - {"name":"未知119","type":"vmess","server":"87.120.106.155","port":2053,"cipher":"auto","uuid":"43244398-a7f4-49c9-8c6e-5cff05c53260","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知120","type":"vmess","server":"connecto3.kolman.com.de","port":8080,"cipher":"auto","uuid":"5190813e-35e1-45dc-b915-189ab4bf46bf","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
+  - {"name":"US38","type":"vmess","server":"dog-us.kunlun01dns.com","port":21009,"cipher":"auto","uuid":"9464ca40-dd75-3742-a628-d931a9f413b2","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"HK7","type":"vmess","server":"8.217.230.196","port":9999,"cipher":"auto","uuid":"02dc4f5b-b87d-410d-b9d5-0c6f921d92f8","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知121","type":"vmess","server":"free.ca.familysharing.ir","port":1051,"cipher":"auto","uuid":"04cacf0a-46d5-81b3-874d-460d7a36c036","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知122","type":"vmess","server":"me-do.movieseryalirani.ir","port":57361,"cipher":"auto","uuid":"9530ee14-f5d5-4442-ab65-60ea19b39fa0","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US39","type":"vmess","server":"mouyhninn-production.up.railway.app","port":443,"cipher":"auto","uuid":"2d62008e-800c-4483-aa9a-f3772a2ce773","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/0dmRnp","headers":{"host":"mouyhninn-production.up.railway.app"}}}
+  - {"name":"US40","type":"vmess","server":"p05.rghvf.sbs","port":1233,"cipher":"auto","uuid":"9b6419f8-8120-442e-a48c-6bf52aef0abf","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US41","type":"vmess","server":"rex.sahebkarami.ir","port":443,"cipher":"auto","uuid":"c8c51efb-0a07-44f6-bec8-131cea784b55","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/cdn/310a7084-9cc1-423a-9876-0a7635b64794/m?ed=2560","headers":{"host":"rex.sahebkarami.ir"}}}
+  - {"name":"US42","type":"vmess","server":"rib9jxayoqjgn2kw.v.3dns.vip","port":443,"cipher":"auto","uuid":"9b31490d-190e-4ef1-af0a-7ccab3e7c3b5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"Rib9JXAYoqjGN2KW.v.3dns.vip"}}}
+  - {"name":"未知123","type":"vmess","server":"cd0.bmi.ir.kolman.com.de","port":80,"cipher":"auto","uuid":"9cce2b45-c226-4501-a9a1-226ed4179795","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
+  - {"name":"未知124","type":"vmess","server":"vip.mygharehshop.ir","port":32899,"cipher":"auto","uuid":"ad155c7d-1be8-4105-b401-eb2ffb53e756","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"cdn.shop.mygharehshop.ir"}}}
+  - {"name":"未知125","type":"vmess","server":"vpn.rezapanel.ir","port":42970,"cipher":"auto","uuid":"571d56be-1229-4280-b041-9c549dad03bd","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知126","type":"vmess","server":"168.222.66.15","port":11371,"cipher":"auto","uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知127","type":"vmess","server":"trtr1.dfsah.org","port":3667,"cipher":"auto","uuid":"7fce633b-3ef1-4f2e-9db1-b704bd4e0526","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知128","type":"vmess","server":"dashboard.nixamarket.top","port":12427,"cipher":"auto","uuid":"31aee0f9-eb75-495f-8694-6da5cb1b5f4b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知129","type":"vmess","server":"91.102.127.131","port":443,"cipher":"auto","uuid":"5d1528fd-3bf5-4948-8a76-24cd11bf1465","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知130","type":"vmess","server":"95.182.94.210","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
+  - {"name":"HK8","type":"vmess","server":"drbkg16egf3fzlm3.v.3dns.vip","port":443,"cipher":"auto","uuid":"f23bb427c1f94373876c2f43e9f790f3","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"DrBKg16eGf3FZlM3.v.3dns.vip"}}}
+  - {"name":"未知131","type":"vmess","server":"sepi.myach.ir","port":2053,"cipher":"auto","uuid":"4ed4b07e-1b5a-464a-a7a8-089951957301","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ukurwuhytuyti4fuow4u05u04ur0[u0udifdhvoohfofhogfhoufhguoghufoisdfhiohihjeiejhoipdjoih","headers":{"host":"aaparatt.myach.ir"}}}
+  - {"name":"未知132","type":"vmess","server":"nlt.reata.ir","port":1020,"cipher":"auto","uuid":"6244c41a-f4c1-4733-a654-c38f7729b13c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"US43","type":"vmess","server":"kfldderwefcf-production.up.railway.app","port":443,"cipher":"auto","uuid":"4c26228c-a8f4-439a-b202-33d2babe3e57","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/ZefLcr","headers":{"host":"kfldderwefcf-production.up.railway.app"}}}
+  - {"name":"未知133","type":"vmess","server":"130.94.93.63","port":14812,"cipher":"auto","uuid":"777d0ead-970a-4144-b8aa-e3aaf3a621f6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/777d0ead"}}
+  - {"name":"US44","type":"vmess","server":"us-nohessss.privnet.store","port":10028,"cipher":"auto","uuid":"e7d4d923-c8f6-4b94-bf05-c5e07a83e2f6","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知134","type":"vmess","server":"206.1.103.45","port":10120,"cipher":"auto","uuid":"40efac41-6ecd-4941-901c-1231ac46b4b4","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知135","type":"vmess","server":"47.129.115.96","port":30330,"cipher":"auto","uuid":"dfa9f875-3805-49d9-8636-46b6899be24e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ca/getData","headers":{"host":"sg-transit-3.nebulacloud.win"}}}
+  - {"name":"US45","type":"vmess","server":"47.88.79.34","port":443,"cipher":"auto","uuid":"9b31490d-190e-4ef1-af0a-7ccab3e7c3b5","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/ws-vmess","headers":{"host":"rib9jxayoqjgn2kw.v.3dns.vip"}}}
+  - {"name":"US46","type":"vmess","server":"chatgpt.com","port":8443,"cipher":"auto","uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/lMnsZUN4/","headers":{"host":"v2ray1.dozapp.xyz"}}}
+  - {"name":"US47","type":"vmess","server":"US122205.ssgreen.org","port":443,"cipher":"auto","uuid":"a0e886c0-0d13-4446-9ad3-1325f595e39e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/wes"}}
+  - {"name":"未知136","type":"vmess","server":"149.88.109.2","port":1270,"cipher":"auto","uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知137","type":"vmess","server":"vmnl30-multi.multiserver-adelshoop.com","port":80,"cipher":"auto","uuid":"91917e63-75c3-4b9f-9721-ea0916919b49","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws"}
+  - {"name":"🇺🇦UA乌克兰","type":"vmess","server":"178.93.212.69","port":11371,"cipher":"auto","uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知138","type":"vmess","server":"206.1.101.206","port":27235,"cipher":"auto","uuid":"1940fac2-2d1b-4330-aebd-69a29271688e","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知139","type":"vmess","server":"45.131.209.253","port":80,"cipher":"none","uuid":"9ac947aa-de86-41c3-9a60-4c061c7c95f0","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess","headers":{"host":"dl3.plot.cценарий.劇情голов0рез.fir3brand.煽動者追逐雷恩.погонезаpейн.wonkacapitano.buzz."}}}
+  - {"name":"未知140","type":"vmess","server":"45.138.72.141","port":443,"cipher":"auto","uuid":"db50a20e-7ff5-4e70-948f-17cc9ca7c154","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/api/v1/gpu-stream/socket","headers":{"host":"renderer-stream-2-62.mirra.now"}}}
+  - {"name":"US48","type":"vmess","server":"18.190.241.238","port":8080,"cipher":"auto","uuid":"c024322f-5a7c-46fb-8c65-976101c67f5b","alterId":0,"tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"未知141","type":"vmess","server":"104.22.30.97","port":80,"cipher":"auto","uuid":"2ac4e269-1576-4f41-8c0d-6242e3c5fd8c","alterId":0,"tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess","headers":{"host":"1270.0.1.dl3.烏克爾拯救聖誕老人電影.yркельпасаетcанту.фильм.urkel.烏克爾救援.wonkacapitano.buzz."}}}
+  - {"name":"未知142","type":"vmess","server":"dl.pristytools.com","port":2096,"cipher":"auto","uuid":"5623d95e-4c7c-41b4-b1ef-8538b8e895ea","alterId":0,"tls":true,"skip-cert-verify":true,"network":"httpupgrade"}
 
 proxy-groups:
   - name: 🚀 节点选择
@@ -219,48 +219,45 @@ proxy-groups:
     proxies:
       - ♻️ 自动选择
       - DIRECT
-      - US 1.2MB/s
       - 未知
+      - US
       - 未知2
-      - US2
       - 未知3
-      - 未知4
+      - US2
+      - 未知4 191.7KB/s
       - 未知5
       - 未知6
       - 未知7
       - 未知8
       - 未知9
-      - US3
       - 未知10
       - 未知11
       - 未知12
-      - US4
       - 未知13
       - 未知14
-      - US5
       - 未知15
+      - US3
+      - US4
       - 未知16
+      - US5
       - 未知17
       - 未知18
-      - US6
-      - US7
-      - US8
       - 未知19
       - 未知20
-      - HK
+      - US6
       - 未知21
       - 未知22
       - 未知23
       - 未知24
       - 未知25
       - 未知26
-      - 未知27 500.0KB/s
+      - 未知27
       - 未知28
+      - US7
       - 未知29
       - 未知30
-      - US9
       - 未知31
-      - 未知32 16.7MB/s
+      - 未知32
       - 未知33
       - 未知34
       - 未知35
@@ -268,157 +265,160 @@ proxy-groups:
       - 未知37
       - 未知38
       - 未知39
+      - US8
       - 未知40
       - 未知41
-      - US10 1.1MB/s
       - 未知42
-      - US11 131.9KB/s
       - 未知43
-      - US12
-      - US13
+      - US9
       - 未知44
+      - US10
       - 未知45
-      - US14
+      - US11
       - 未知46
       - 未知47
       - 未知48
-      - US15
+      - HK
       - 未知49
-      - US16
-      - US17
       - 未知50
       - 未知51
+      - US12
       - 未知52
+      - US13
       - 未知53
       - 未知54
+      - US14
+      - HK2
       - 未知55
-      - US18
       - 未知56
+      - US15
       - 未知57
+      - HK3
       - 未知58
-      - 未知59 30.6MB/s
+      - US16
+      - 未知59
       - 未知60
       - 未知61
-      - US19
       - 未知62
+      - HK4
       - 未知63
       - 未知64
+      - US17
+      - US18
       - 未知65
       - 未知66
       - 未知67
+      - US19
+      - US20
       - 未知68
-      - 未知69
-      - 🇳🇿NZ新西兰 22.2MB/s
+      - TW
+      - 未知69 7.2MB/s
       - 未知70
       - 未知71
       - 未知72
-      - HK2
-      - US20
       - 未知73
-      - US21
       - 未知74
       - 未知75
-      - US22
-      - US23 983.0KB/s
+      - US21
       - 未知76
       - 未知77
       - 未知78
       - 未知79
       - 未知80
+      - HK5
       - 未知81
       - 未知82
-      - US24
       - 未知83
-      - US25
+      - US22
+      - US23
+      - US24
       - 未知84
+      - US25
       - 未知85
-      - US26
       - 未知86
       - 未知87
-      - US27
-      - US28
-      - US29
       - 未知88
       - 未知89
       - 未知90
+      - US26
       - 未知91
-      - US30
       - 未知92
       - 未知93
       - 未知94
       - 未知95
-      - HK3
       - 未知96
       - 未知97
-      - US31
       - 未知98
-      - US32
       - 未知99
-      - US33
-      - US34
-      - US35
+      - US27
       - 未知100
       - 未知101
-      - US36
-      - US37
+      - US28
       - 未知102
-      - US38
-      - US39 844.3KB/s
       - 未知103
-      - US40
-      - US41
+      - US29
+      - US30
       - 未知104
-      - TW
+      - US31
       - 未知105
       - 未知106
-      - HK4
       - 未知107
       - 未知108
-      - US42
+      - US32
+      - HK6
+      - US33 39.1MB/s
       - 未知109
-      - US43
-      - US44
       - 未知110
       - 未知111
-      - US45
-      - HK5
+      - US34 59.9KB/s
       - 未知112
+      - US35
       - 未知113
+      - US36 66.3KB/s
       - 未知114
-      - US46
-      - US47 1.1MB/s
       - 未知115
+      - US37
       - 未知116
       - 未知117
-      - HK6
       - 未知118
-      - US48
-      - US49 1.7MB/s
       - 未知119
-      - US50
       - 未知120
+      - US38
+      - HK7
       - 未知121
       - 未知122
+      - US39
+      - US40
+      - US41
+      - US42
       - 未知123
       - 未知124
-      - HK7
       - 未知125
       - 未知126
       - 未知127
       - 未知128
       - 未知129
       - 未知130
-      - 未知131
-      - US51
-      - 未知132
       - HK8
+      - 未知131
+      - 未知132
+      - US43
       - 未知133
-      - US52
-      - HK9
+      - US44
       - 未知134
       - 未知135
+      - US45
+      - US46
+      - US47
       - 未知136
       - 未知137
+      - 🇺🇦UA乌克兰
+      - 未知138
+      - 未知139
+      - 未知140
+      - US48
+      - 未知141
+      - 未知142
 
   - name: ♻️ 自动选择
     type: url-test
@@ -426,48 +426,45 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - US 1.2MB/s
       - 未知
+      - US
       - 未知2
-      - US2
       - 未知3
-      - 未知4
+      - US2
+      - 未知4 191.7KB/s
       - 未知5
       - 未知6
       - 未知7
       - 未知8
       - 未知9
-      - US3
       - 未知10
       - 未知11
       - 未知12
-      - US4
       - 未知13
       - 未知14
-      - US5
       - 未知15
+      - US3
+      - US4
       - 未知16
+      - US5
       - 未知17
       - 未知18
-      - US6
-      - US7
-      - US8
       - 未知19
       - 未知20
-      - HK
+      - US6
       - 未知21
       - 未知22
       - 未知23
       - 未知24
       - 未知25
       - 未知26
-      - 未知27 500.0KB/s
+      - 未知27
       - 未知28
+      - US7
       - 未知29
       - 未知30
-      - US9
       - 未知31
-      - 未知32 16.7MB/s
+      - 未知32
       - 未知33
       - 未知34
       - 未知35
@@ -475,157 +472,160 @@ proxy-groups:
       - 未知37
       - 未知38
       - 未知39
+      - US8
       - 未知40
       - 未知41
-      - US10 1.1MB/s
       - 未知42
-      - US11 131.9KB/s
       - 未知43
-      - US12
-      - US13
+      - US9
       - 未知44
+      - US10
       - 未知45
-      - US14
+      - US11
       - 未知46
       - 未知47
       - 未知48
-      - US15
+      - HK
       - 未知49
-      - US16
-      - US17
       - 未知50
       - 未知51
+      - US12
       - 未知52
+      - US13
       - 未知53
       - 未知54
+      - US14
+      - HK2
       - 未知55
-      - US18
       - 未知56
+      - US15
       - 未知57
+      - HK3
       - 未知58
-      - 未知59 30.6MB/s
+      - US16
+      - 未知59
       - 未知60
       - 未知61
-      - US19
       - 未知62
+      - HK4
       - 未知63
       - 未知64
+      - US17
+      - US18
       - 未知65
       - 未知66
       - 未知67
+      - US19
+      - US20
       - 未知68
-      - 未知69
-      - 🇳🇿NZ新西兰 22.2MB/s
+      - TW
+      - 未知69 7.2MB/s
       - 未知70
       - 未知71
       - 未知72
-      - HK2
-      - US20
       - 未知73
-      - US21
       - 未知74
       - 未知75
-      - US22
-      - US23 983.0KB/s
+      - US21
       - 未知76
       - 未知77
       - 未知78
       - 未知79
       - 未知80
+      - HK5
       - 未知81
       - 未知82
-      - US24
       - 未知83
-      - US25
+      - US22
+      - US23
+      - US24
       - 未知84
+      - US25
       - 未知85
-      - US26
       - 未知86
       - 未知87
-      - US27
-      - US28
-      - US29
       - 未知88
       - 未知89
       - 未知90
+      - US26
       - 未知91
-      - US30
       - 未知92
       - 未知93
       - 未知94
       - 未知95
-      - HK3
       - 未知96
       - 未知97
-      - US31
       - 未知98
-      - US32
       - 未知99
-      - US33
-      - US34
-      - US35
+      - US27
       - 未知100
       - 未知101
-      - US36
-      - US37
+      - US28
       - 未知102
-      - US38
-      - US39 844.3KB/s
       - 未知103
-      - US40
-      - US41
+      - US29
+      - US30
       - 未知104
-      - TW
+      - US31
       - 未知105
       - 未知106
-      - HK4
       - 未知107
       - 未知108
-      - US42
+      - US32
+      - HK6
+      - US33 39.1MB/s
       - 未知109
-      - US43
-      - US44
       - 未知110
       - 未知111
-      - US45
-      - HK5
+      - US34 59.9KB/s
       - 未知112
+      - US35
       - 未知113
+      - US36 66.3KB/s
       - 未知114
-      - US46
-      - US47 1.1MB/s
       - 未知115
+      - US37
       - 未知116
       - 未知117
-      - HK6
       - 未知118
-      - US48
-      - US49 1.7MB/s
       - 未知119
-      - US50
       - 未知120
+      - US38
+      - HK7
       - 未知121
       - 未知122
+      - US39
+      - US40
+      - US41
+      - US42
       - 未知123
       - 未知124
-      - HK7
       - 未知125
       - 未知126
       - 未知127
       - 未知128
       - 未知129
       - 未知130
-      - 未知131
-      - US51
-      - 未知132
       - HK8
+      - 未知131
+      - 未知132
+      - US43
       - 未知133
-      - US52
-      - HK9
+      - US44
       - 未知134
       - 未知135
+      - US45
+      - US46
+      - US47
       - 未知136
       - 未知137
+      - 🇺🇦UA乌克兰
+      - 未知138
+      - 未知139
+      - 未知140
+      - US48
+      - 未知141
+      - 未知142
 
   - name: 🌍 国外媒体
     type: select
@@ -633,48 +633,45 @@ proxy-groups:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - US 1.2MB/s
       - 未知
+      - US
       - 未知2
-      - US2
       - 未知3
-      - 未知4
+      - US2
+      - 未知4 191.7KB/s
       - 未知5
       - 未知6
       - 未知7
       - 未知8
       - 未知9
-      - US3
       - 未知10
       - 未知11
       - 未知12
-      - US4
       - 未知13
       - 未知14
-      - US5
       - 未知15
+      - US3
+      - US4
       - 未知16
+      - US5
       - 未知17
       - 未知18
-      - US6
-      - US7
-      - US8
       - 未知19
       - 未知20
-      - HK
+      - US6
       - 未知21
       - 未知22
       - 未知23
       - 未知24
       - 未知25
       - 未知26
-      - 未知27 500.0KB/s
+      - 未知27
       - 未知28
+      - US7
       - 未知29
       - 未知30
-      - US9
       - 未知31
-      - 未知32 16.7MB/s
+      - 未知32
       - 未知33
       - 未知34
       - 未知35
@@ -682,205 +679,205 @@ proxy-groups:
       - 未知37
       - 未知38
       - 未知39
+      - US8
       - 未知40
       - 未知41
-      - US10 1.1MB/s
       - 未知42
-      - US11 131.9KB/s
       - 未知43
-      - US12
-      - US13
+      - US9
       - 未知44
+      - US10
       - 未知45
-      - US14
+      - US11
       - 未知46
       - 未知47
       - 未知48
-      - US15
+      - HK
       - 未知49
-      - US16
-      - US17
       - 未知50
       - 未知51
+      - US12
       - 未知52
+      - US13
       - 未知53
       - 未知54
+      - US14
+      - HK2
       - 未知55
-      - US18
       - 未知56
+      - US15
       - 未知57
+      - HK3
       - 未知58
-      - 未知59 30.6MB/s
+      - US16
+      - 未知59
       - 未知60
       - 未知61
-      - US19
       - 未知62
+      - HK4
       - 未知63
       - 未知64
+      - US17
+      - US18
       - 未知65
       - 未知66
       - 未知67
+      - US19
+      - US20
       - 未知68
-      - 未知69
-      - 🇳🇿NZ新西兰 22.2MB/s
+      - TW
+      - 未知69 7.2MB/s
       - 未知70
       - 未知71
       - 未知72
-      - HK2
-      - US20
       - 未知73
-      - US21
       - 未知74
       - 未知75
-      - US22
-      - US23 983.0KB/s
+      - US21
       - 未知76
       - 未知77
       - 未知78
       - 未知79
       - 未知80
+      - HK5
       - 未知81
       - 未知82
-      - US24
       - 未知83
-      - US25
+      - US22
+      - US23
+      - US24
       - 未知84
+      - US25
       - 未知85
-      - US26
       - 未知86
       - 未知87
-      - US27
-      - US28
-      - US29
       - 未知88
       - 未知89
       - 未知90
+      - US26
       - 未知91
-      - US30
       - 未知92
       - 未知93
       - 未知94
       - 未知95
-      - HK3
       - 未知96
       - 未知97
-      - US31
       - 未知98
-      - US32
       - 未知99
-      - US33
-      - US34
-      - US35
+      - US27
       - 未知100
       - 未知101
-      - US36
-      - US37
+      - US28
       - 未知102
-      - US38
-      - US39 844.3KB/s
       - 未知103
-      - US40
-      - US41
+      - US29
+      - US30
       - 未知104
-      - TW
+      - US31
       - 未知105
       - 未知106
-      - HK4
       - 未知107
       - 未知108
-      - US42
+      - US32
+      - HK6
+      - US33 39.1MB/s
       - 未知109
-      - US43
-      - US44
       - 未知110
       - 未知111
-      - US45
-      - HK5
+      - US34 59.9KB/s
       - 未知112
+      - US35
       - 未知113
+      - US36 66.3KB/s
       - 未知114
-      - US46
-      - US47 1.1MB/s
       - 未知115
+      - US37
       - 未知116
       - 未知117
-      - HK6
       - 未知118
-      - US48
-      - US49 1.7MB/s
       - 未知119
-      - US50
       - 未知120
+      - US38
+      - HK7
       - 未知121
       - 未知122
+      - US39
+      - US40
+      - US41
+      - US42
       - 未知123
       - 未知124
-      - HK7
       - 未知125
       - 未知126
       - 未知127
       - 未知128
       - 未知129
       - 未知130
-      - 未知131
-      - US51
-      - 未知132
       - HK8
+      - 未知131
+      - 未知132
+      - US43
       - 未知133
-      - US52
-      - HK9
+      - US44
       - 未知134
       - 未知135
+      - US45
+      - US46
+      - US47
       - 未知136
       - 未知137
+      - 🇺🇦UA乌克兰
+      - 未知138
+      - 未知139
+      - 未知140
+      - US48
+      - 未知141
+      - 未知142
 
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - US 1.2MB/s
       - 未知
+      - US
       - 未知2
-      - US2
       - 未知3
-      - 未知4
+      - US2
+      - 未知4 191.7KB/s
       - 未知5
       - 未知6
       - 未知7
       - 未知8
       - 未知9
-      - US3
       - 未知10
       - 未知11
       - 未知12
-      - US4
       - 未知13
       - 未知14
-      - US5
       - 未知15
+      - US3
+      - US4
       - 未知16
+      - US5
       - 未知17
       - 未知18
-      - US6
-      - US7
-      - US8
       - 未知19
       - 未知20
-      - HK
+      - US6
       - 未知21
       - 未知22
       - 未知23
       - 未知24
       - 未知25
       - 未知26
-      - 未知27 500.0KB/s
+      - 未知27
       - 未知28
+      - US7
       - 未知29
       - 未知30
-      - US9
       - 未知31
-      - 未知32 16.7MB/s
+      - 未知32
       - 未知33
       - 未知34
       - 未知35
@@ -888,205 +885,205 @@ proxy-groups:
       - 未知37
       - 未知38
       - 未知39
+      - US8
       - 未知40
       - 未知41
-      - US10 1.1MB/s
       - 未知42
-      - US11 131.9KB/s
       - 未知43
-      - US12
-      - US13
+      - US9
       - 未知44
+      - US10
       - 未知45
-      - US14
+      - US11
       - 未知46
       - 未知47
       - 未知48
-      - US15
+      - HK
       - 未知49
-      - US16
-      - US17
       - 未知50
       - 未知51
+      - US12
       - 未知52
+      - US13
       - 未知53
       - 未知54
+      - US14
+      - HK2
       - 未知55
-      - US18
       - 未知56
+      - US15
       - 未知57
+      - HK3
       - 未知58
-      - 未知59 30.6MB/s
+      - US16
+      - 未知59
       - 未知60
       - 未知61
-      - US19
       - 未知62
+      - HK4
       - 未知63
       - 未知64
+      - US17
+      - US18
       - 未知65
       - 未知66
       - 未知67
+      - US19
+      - US20
       - 未知68
-      - 未知69
-      - 🇳🇿NZ新西兰 22.2MB/s
+      - TW
+      - 未知69 7.2MB/s
       - 未知70
       - 未知71
       - 未知72
-      - HK2
-      - US20
       - 未知73
-      - US21
       - 未知74
       - 未知75
-      - US22
-      - US23 983.0KB/s
+      - US21
       - 未知76
       - 未知77
       - 未知78
       - 未知79
       - 未知80
+      - HK5
       - 未知81
       - 未知82
-      - US24
       - 未知83
-      - US25
+      - US22
+      - US23
+      - US24
       - 未知84
+      - US25
       - 未知85
-      - US26
       - 未知86
       - 未知87
-      - US27
-      - US28
-      - US29
       - 未知88
       - 未知89
       - 未知90
+      - US26
       - 未知91
-      - US30
       - 未知92
       - 未知93
       - 未知94
       - 未知95
-      - HK3
       - 未知96
       - 未知97
-      - US31
       - 未知98
-      - US32
       - 未知99
-      - US33
-      - US34
-      - US35
+      - US27
       - 未知100
       - 未知101
-      - US36
-      - US37
+      - US28
       - 未知102
-      - US38
-      - US39 844.3KB/s
       - 未知103
-      - US40
-      - US41
+      - US29
+      - US30
       - 未知104
-      - TW
+      - US31
       - 未知105
       - 未知106
-      - HK4
       - 未知107
       - 未知108
-      - US42
+      - US32
+      - HK6
+      - US33 39.1MB/s
       - 未知109
-      - US43
-      - US44
       - 未知110
       - 未知111
-      - US45
-      - HK5
+      - US34 59.9KB/s
       - 未知112
+      - US35
       - 未知113
+      - US36 66.3KB/s
       - 未知114
-      - US46
-      - US47 1.1MB/s
       - 未知115
+      - US37
       - 未知116
       - 未知117
-      - HK6
       - 未知118
-      - US48
-      - US49 1.7MB/s
       - 未知119
-      - US50
       - 未知120
+      - US38
+      - HK7
       - 未知121
       - 未知122
+      - US39
+      - US40
+      - US41
+      - US42
       - 未知123
       - 未知124
-      - HK7
       - 未知125
       - 未知126
       - 未知127
       - 未知128
       - 未知129
       - 未知130
-      - 未知131
-      - US51
-      - 未知132
       - HK8
+      - 未知131
+      - 未知132
+      - US43
       - 未知133
-      - US52
-      - HK9
+      - US44
       - 未知134
       - 未知135
+      - US45
+      - US46
+      - US47
       - 未知136
       - 未知137
+      - 🇺🇦UA乌克兰
+      - 未知138
+      - 未知139
+      - 未知140
+      - US48
+      - 未知141
+      - 未知142
 
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
-      - US 1.2MB/s
       - 未知
+      - US
       - 未知2
-      - US2
       - 未知3
-      - 未知4
+      - US2
+      - 未知4 191.7KB/s
       - 未知5
       - 未知6
       - 未知7
       - 未知8
       - 未知9
-      - US3
       - 未知10
       - 未知11
       - 未知12
-      - US4
       - 未知13
       - 未知14
-      - US5
       - 未知15
+      - US3
+      - US4
       - 未知16
+      - US5
       - 未知17
       - 未知18
-      - US6
-      - US7
-      - US8
       - 未知19
       - 未知20
-      - HK
+      - US6
       - 未知21
       - 未知22
       - 未知23
       - 未知24
       - 未知25
       - 未知26
-      - 未知27 500.0KB/s
+      - 未知27
       - 未知28
+      - US7
       - 未知29
       - 未知30
-      - US9
       - 未知31
-      - 未知32 16.7MB/s
+      - 未知32
       - 未知33
       - 未知34
       - 未知35
@@ -1094,205 +1091,205 @@ proxy-groups:
       - 未知37
       - 未知38
       - 未知39
+      - US8
       - 未知40
       - 未知41
-      - US10 1.1MB/s
       - 未知42
-      - US11 131.9KB/s
       - 未知43
-      - US12
-      - US13
+      - US9
       - 未知44
+      - US10
       - 未知45
-      - US14
+      - US11
       - 未知46
       - 未知47
       - 未知48
-      - US15
+      - HK
       - 未知49
-      - US16
-      - US17
       - 未知50
       - 未知51
+      - US12
       - 未知52
+      - US13
       - 未知53
       - 未知54
+      - US14
+      - HK2
       - 未知55
-      - US18
       - 未知56
+      - US15
       - 未知57
+      - HK3
       - 未知58
-      - 未知59 30.6MB/s
+      - US16
+      - 未知59
       - 未知60
       - 未知61
-      - US19
       - 未知62
+      - HK4
       - 未知63
       - 未知64
+      - US17
+      - US18
       - 未知65
       - 未知66
       - 未知67
+      - US19
+      - US20
       - 未知68
-      - 未知69
-      - 🇳🇿NZ新西兰 22.2MB/s
+      - TW
+      - 未知69 7.2MB/s
       - 未知70
       - 未知71
       - 未知72
-      - HK2
-      - US20
       - 未知73
-      - US21
       - 未知74
       - 未知75
-      - US22
-      - US23 983.0KB/s
+      - US21
       - 未知76
       - 未知77
       - 未知78
       - 未知79
       - 未知80
+      - HK5
       - 未知81
       - 未知82
-      - US24
       - 未知83
-      - US25
+      - US22
+      - US23
+      - US24
       - 未知84
+      - US25
       - 未知85
-      - US26
       - 未知86
       - 未知87
-      - US27
-      - US28
-      - US29
       - 未知88
       - 未知89
       - 未知90
+      - US26
       - 未知91
-      - US30
       - 未知92
       - 未知93
       - 未知94
       - 未知95
-      - HK3
       - 未知96
       - 未知97
-      - US31
       - 未知98
-      - US32
       - 未知99
-      - US33
-      - US34
-      - US35
+      - US27
       - 未知100
       - 未知101
-      - US36
-      - US37
+      - US28
       - 未知102
-      - US38
-      - US39 844.3KB/s
       - 未知103
-      - US40
-      - US41
+      - US29
+      - US30
       - 未知104
-      - TW
+      - US31
       - 未知105
       - 未知106
-      - HK4
       - 未知107
       - 未知108
-      - US42
+      - US32
+      - HK6
+      - US33 39.1MB/s
       - 未知109
-      - US43
-      - US44
       - 未知110
       - 未知111
-      - US45
-      - HK5
+      - US34 59.9KB/s
       - 未知112
+      - US35
       - 未知113
+      - US36 66.3KB/s
       - 未知114
-      - US46
-      - US47 1.1MB/s
       - 未知115
+      - US37
       - 未知116
       - 未知117
-      - HK6
       - 未知118
-      - US48
-      - US49 1.7MB/s
       - 未知119
-      - US50
       - 未知120
+      - US38
+      - HK7
       - 未知121
       - 未知122
+      - US39
+      - US40
+      - US41
+      - US42
       - 未知123
       - 未知124
-      - HK7
       - 未知125
       - 未知126
       - 未知127
       - 未知128
       - 未知129
       - 未知130
-      - 未知131
-      - US51
-      - 未知132
       - HK8
+      - 未知131
+      - 未知132
+      - US43
       - 未知133
-      - US52
-      - HK9
+      - US44
       - 未知134
       - 未知135
+      - US45
+      - US46
+      - US47
       - 未知136
       - 未知137
+      - 🇺🇦UA乌克兰
+      - 未知138
+      - 未知139
+      - 未知140
+      - US48
+      - 未知141
+      - 未知142
 
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
-      - US 1.2MB/s
       - 未知
+      - US
       - 未知2
-      - US2
       - 未知3
-      - 未知4
+      - US2
+      - 未知4 191.7KB/s
       - 未知5
       - 未知6
       - 未知7
       - 未知8
       - 未知9
-      - US3
       - 未知10
       - 未知11
       - 未知12
-      - US4
       - 未知13
       - 未知14
-      - US5
       - 未知15
+      - US3
+      - US4
       - 未知16
+      - US5
       - 未知17
       - 未知18
-      - US6
-      - US7
-      - US8
       - 未知19
       - 未知20
-      - HK
+      - US6
       - 未知21
       - 未知22
       - 未知23
       - 未知24
       - 未知25
       - 未知26
-      - 未知27 500.0KB/s
+      - 未知27
       - 未知28
+      - US7
       - 未知29
       - 未知30
-      - US9
       - 未知31
-      - 未知32 16.7MB/s
+      - 未知32
       - 未知33
       - 未知34
       - 未知35
@@ -1300,157 +1297,160 @@ proxy-groups:
       - 未知37
       - 未知38
       - 未知39
+      - US8
       - 未知40
       - 未知41
-      - US10 1.1MB/s
       - 未知42
-      - US11 131.9KB/s
       - 未知43
-      - US12
-      - US13
+      - US9
       - 未知44
+      - US10
       - 未知45
-      - US14
+      - US11
       - 未知46
       - 未知47
       - 未知48
-      - US15
+      - HK
       - 未知49
-      - US16
-      - US17
       - 未知50
       - 未知51
+      - US12
       - 未知52
+      - US13
       - 未知53
       - 未知54
+      - US14
+      - HK2
       - 未知55
-      - US18
       - 未知56
+      - US15
       - 未知57
+      - HK3
       - 未知58
-      - 未知59 30.6MB/s
+      - US16
+      - 未知59
       - 未知60
       - 未知61
-      - US19
       - 未知62
+      - HK4
       - 未知63
       - 未知64
+      - US17
+      - US18
       - 未知65
       - 未知66
       - 未知67
+      - US19
+      - US20
       - 未知68
-      - 未知69
-      - 🇳🇿NZ新西兰 22.2MB/s
+      - TW
+      - 未知69 7.2MB/s
       - 未知70
       - 未知71
       - 未知72
-      - HK2
-      - US20
       - 未知73
-      - US21
       - 未知74
       - 未知75
-      - US22
-      - US23 983.0KB/s
+      - US21
       - 未知76
       - 未知77
       - 未知78
       - 未知79
       - 未知80
+      - HK5
       - 未知81
       - 未知82
-      - US24
       - 未知83
-      - US25
+      - US22
+      - US23
+      - US24
       - 未知84
+      - US25
       - 未知85
-      - US26
       - 未知86
       - 未知87
-      - US27
-      - US28
-      - US29
       - 未知88
       - 未知89
       - 未知90
+      - US26
       - 未知91
-      - US30
       - 未知92
       - 未知93
       - 未知94
       - 未知95
-      - HK3
       - 未知96
       - 未知97
-      - US31
       - 未知98
-      - US32
       - 未知99
-      - US33
-      - US34
-      - US35
+      - US27
       - 未知100
       - 未知101
-      - US36
-      - US37
+      - US28
       - 未知102
-      - US38
-      - US39 844.3KB/s
       - 未知103
-      - US40
-      - US41
+      - US29
+      - US30
       - 未知104
-      - TW
+      - US31
       - 未知105
       - 未知106
-      - HK4
       - 未知107
       - 未知108
-      - US42
+      - US32
+      - HK6
+      - US33 39.1MB/s
       - 未知109
-      - US43
-      - US44
       - 未知110
       - 未知111
-      - US45
-      - HK5
+      - US34 59.9KB/s
       - 未知112
+      - US35
       - 未知113
+      - US36 66.3KB/s
       - 未知114
-      - US46
-      - US47 1.1MB/s
       - 未知115
+      - US37
       - 未知116
       - 未知117
-      - HK6
       - 未知118
-      - US48
-      - US49 1.7MB/s
       - 未知119
-      - US50
       - 未知120
+      - US38
+      - HK7
       - 未知121
       - 未知122
+      - US39
+      - US40
+      - US41
+      - US42
       - 未知123
       - 未知124
-      - HK7
       - 未知125
       - 未知126
       - 未知127
       - 未知128
       - 未知129
       - 未知130
-      - 未知131
-      - US51
-      - 未知132
       - HK8
+      - 未知131
+      - 未知132
+      - US43
       - 未知133
-      - US52
-      - HK9
+      - US44
       - 未知134
       - 未知135
+      - US45
+      - US46
+      - US47
       - 未知136
       - 未知137
+      - 🇺🇦UA乌克兰
+      - 未知138
+      - 未知139
+      - 未知140
+      - US48
+      - 未知141
+      - 未知142
 
   - name: 🎯 全球直连
     type: select
@@ -1474,48 +1474,45 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - US 1.2MB/s
       - 未知
+      - US
       - 未知2
-      - US2
       - 未知3
-      - 未知4
+      - US2
+      - 未知4 191.7KB/s
       - 未知5
       - 未知6
       - 未知7
       - 未知8
       - 未知9
-      - US3
       - 未知10
       - 未知11
       - 未知12
-      - US4
       - 未知13
       - 未知14
-      - US5
       - 未知15
+      - US3
+      - US4
       - 未知16
+      - US5
       - 未知17
       - 未知18
-      - US6
-      - US7
-      - US8
       - 未知19
       - 未知20
-      - HK
+      - US6
       - 未知21
       - 未知22
       - 未知23
       - 未知24
       - 未知25
       - 未知26
-      - 未知27 500.0KB/s
+      - 未知27
       - 未知28
+      - US7
       - 未知29
       - 未知30
-      - US9
       - 未知31
-      - 未知32 16.7MB/s
+      - 未知32
       - 未知33
       - 未知34
       - 未知35
@@ -1523,157 +1520,160 @@ proxy-groups:
       - 未知37
       - 未知38
       - 未知39
+      - US8
       - 未知40
       - 未知41
-      - US10 1.1MB/s
       - 未知42
-      - US11 131.9KB/s
       - 未知43
-      - US12
-      - US13
+      - US9
       - 未知44
+      - US10
       - 未知45
-      - US14
+      - US11
       - 未知46
       - 未知47
       - 未知48
-      - US15
+      - HK
       - 未知49
-      - US16
-      - US17
       - 未知50
       - 未知51
+      - US12
       - 未知52
+      - US13
       - 未知53
       - 未知54
+      - US14
+      - HK2
       - 未知55
-      - US18
       - 未知56
+      - US15
       - 未知57
+      - HK3
       - 未知58
-      - 未知59 30.6MB/s
+      - US16
+      - 未知59
       - 未知60
       - 未知61
-      - US19
       - 未知62
+      - HK4
       - 未知63
       - 未知64
+      - US17
+      - US18
       - 未知65
       - 未知66
       - 未知67
+      - US19
+      - US20
       - 未知68
-      - 未知69
-      - 🇳🇿NZ新西兰 22.2MB/s
+      - TW
+      - 未知69 7.2MB/s
       - 未知70
       - 未知71
       - 未知72
-      - HK2
-      - US20
       - 未知73
-      - US21
       - 未知74
       - 未知75
-      - US22
-      - US23 983.0KB/s
+      - US21
       - 未知76
       - 未知77
       - 未知78
       - 未知79
       - 未知80
+      - HK5
       - 未知81
       - 未知82
-      - US24
       - 未知83
-      - US25
+      - US22
+      - US23
+      - US24
       - 未知84
+      - US25
       - 未知85
-      - US26
       - 未知86
       - 未知87
-      - US27
-      - US28
-      - US29
       - 未知88
       - 未知89
       - 未知90
+      - US26
       - 未知91
-      - US30
       - 未知92
       - 未知93
       - 未知94
       - 未知95
-      - HK3
       - 未知96
       - 未知97
-      - US31
       - 未知98
-      - US32
       - 未知99
-      - US33
-      - US34
-      - US35
+      - US27
       - 未知100
       - 未知101
-      - US36
-      - US37
+      - US28
       - 未知102
-      - US38
-      - US39 844.3KB/s
       - 未知103
-      - US40
-      - US41
+      - US29
+      - US30
       - 未知104
-      - TW
+      - US31
       - 未知105
       - 未知106
-      - HK4
       - 未知107
       - 未知108
-      - US42
+      - US32
+      - HK6
+      - US33 39.1MB/s
       - 未知109
-      - US43
-      - US44
       - 未知110
       - 未知111
-      - US45
-      - HK5
+      - US34 59.9KB/s
       - 未知112
+      - US35
       - 未知113
+      - US36 66.3KB/s
       - 未知114
-      - US46
-      - US47 1.1MB/s
       - 未知115
+      - US37
       - 未知116
       - 未知117
-      - HK6
       - 未知118
-      - US48
-      - US49 1.7MB/s
       - 未知119
-      - US50
       - 未知120
+      - US38
+      - HK7
       - 未知121
       - 未知122
+      - US39
+      - US40
+      - US41
+      - US42
       - 未知123
       - 未知124
-      - HK7
       - 未知125
       - 未知126
       - 未知127
       - 未知128
       - 未知129
       - 未知130
-      - 未知131
-      - US51
-      - 未知132
       - HK8
+      - 未知131
+      - 未知132
+      - US43
       - 未知133
-      - US52
-      - HK9
+      - US44
       - 未知134
       - 未知135
+      - US45
+      - US46
+      - US47
       - 未知136
       - 未知137
+      - 🇺🇦UA乌克兰
+      - 未知138
+      - 未知139
+      - 未知140
+      - US48
+      - 未知141
+      - 未知142
 
 
 rules:
