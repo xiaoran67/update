@@ -6,7 +6,132 @@ log-level: info
 external-controller: '127.0.0.1:9090'
 
 proxies:
-  - name: "节点日期：2026-12-29"
+  - name: "节点日期：2026-12-30"
+    type: vless
+    server: "78.40.209.238"
+    port: 443
+    uuid: "a1e766a0-bc27-4d08-a462-98ac9e26db31"
+    udp: true
+    tls: true
+    client-fingerprint: "firefox"
+    servername: "sempre.moscow"
+    reality-opts:
+      public-key: "pCeD1QRrKZk3GFSJ1HPYi7nsDiOaViF5LeJUosmgQx0"
+      short-id: "6789f9d3"
+  - name: "JP【高速节点：https://vip.a3f.xyz】1"
+    type: ss
+    server: "8.216.7.48"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "PL【高速节点：https://vip.a3f.xyz】2"
+    type: vless
+    server: "45.194.66.117"
+    port: 10443
+    uuid: "16390237-db45-4698-989e-51c12d9327ad"
+    udp: true
+    tls: true
+    client-fingerprint: "firefox"
+    servername: "sirnichki.online"
+    reality-opts:
+      public-key: "t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo"
+      short-id: "4de271fe8843f745"
+  - name: "BR【高速节点：https://vip.a3f.xyz】3"
+    type: vless
+    server: "151.243.137.69"
+    port: 443
+    uuid: "93cd0a98-d0f4-4d4b-87af-e026bdf3d131"
+    flow: "xtls-rprx-vision"
+    udp: true
+    tls: true
+    client-fingerprint: "chrome"
+    servername: "www.ubuntu.com"
+    reality-opts:
+      public-key: "N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI"
+      short-id: "6e2db02bd362b772"
+  - name: "IE【高速节点：https://vip.a3f.xyz】4"
+    type: ss
+    server: "34.254.180.71"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
+    udp: true
+  - name: "DE【高速节点：https://vip.a3f.xyz】5"
+    type: ss
+    server: "8.209.118.36"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "DE【高速节点：https://vip.a3f.xyz】6"
+    type: ss
+    server: "8.209.96.89"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "IT【高速节点：https://vip.a3f.xyz】7"
+    type: ss
+    server: "202.50.253.83"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "IT【高速节点：https://vip.a3f.xyz】8"
+    type: ss
+    server: "202.50.253.56"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "IT【高速节点：https://vip.a3f.xyz】9"
+    type: ss
+    server: "202.50.253.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "IT【高速节点：https://vip.a3f.xyz】10"
+    type: vless
+    server: "202.50.253.88"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    udp: true
+    tls: true
+    client-fingerprint: "random"
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "IT【高速节点：https://vip.a3f.xyz】11"
+    type: vless
+    server: "202.50.253.61"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    udp: true
+    tls: true
+    client-fingerprint: "random"
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "IT【高速节点：https://vip.a3f.xyz】12"
+    type: vless
+    server: "202.50.253.79"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    udp: true
+    tls: true
+    client-fingerprint: "random"
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "PL【高速节点：https://vip.a3f.xyz】13"
     type: vless
     server: "45.194.66.117"
     port: 9443
@@ -19,157 +144,6 @@ proxies:
     reality-opts:
       public-key: "t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo"
       short-id: "4de271fe8843f745"
-  - name: "DE【高速节点：https://vip.a3f.xyz】1"
-    type: vmess
-    server: "64.204.147.98"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "DE【高速节点：https://vip.a3f.xyz】2"
-    type: vmess
-    server: "151.242.31.125"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "FI【高速节点：https://vip.a3f.xyz】3"
-    type: vless
-    server: "6eceedt.tr2.safetunn.shop"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    flow: "xtls-rprx-vision"
-    udp: true
-    tls: true
-    client-fingerprint: "firefox"
-    servername: "6eceedt.tr2.safetunn.shop"
-    reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-  - name: "FI【高速节点：https://vip.a3f.xyz】4"
-    type: vless
-    server: "164.5.225.111"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    flow: "xtls-rprx-vision"
-    udp: true
-    tls: true
-    client-fingerprint: "firefox"
-    servername: "6eceedt.tr2.safetunn.shop"
-    reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-  - name: "LV【高速节点：https://vip.a3f.xyz】5"
-    type: vless
-    server: "31.58.46.81"
-    port: 8443
-    uuid: "61256f14-a0a7-5bbe-864d-af285fb94799"
-    flow: "xtls-rprx-vision"
-    udp: true
-    tls: true
-    client-fingerprint: "chrome"
-    servername: "lsm.lv"
-    reality-opts:
-      public-key: "xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0"
-      short-id: "2213b3d6"
-  - name: "CA【高速节点：https://vip.a3f.xyz】6"
-    type: vless
-    server: "imaginary-warren.video-streams.org"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: "imaginary-warren.video-streams.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "imaginary-warren.video-streams.org"
-  - name: "CA【高速节点：https://vip.a3f.xyz】7"
-    type: vless
-    server: "piracy-android.video-streams.org"
-    port: 443
-    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: "piracy-android.video-streams.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "piracy-android.video-streams.org"
-  - name: "GB【高速节点：https://vip.a3f.xyz】8"
-    type: vmess
-    server: "82.153.62.171"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "CH【高速节点：https://vip.a3f.xyz】9"
-    type: vmess
-    server: "178.83.209.69"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "DE【高速节点：https://vip.a3f.xyz】10"
-    type: vmess
-    server: "64.204.147.80"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "DE【高速节点：https://vip.a3f.xyz】11"
-    type: vmess
-    server: "151.242.31.177"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    cipher: "auto"
-    alterId: 0
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "IR【高速节点：https://vip.a3f.xyz】12"
-    type: vless
-    server: "v5p.sabermusic.ir"
-    port: 443
-    uuid: "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
-    udp: true
-    tls: true
-    skip-cert-verify: false
-  - name: "SE【高速节点：https://vip.a3f.xyz】13"
-    type: vless
-    server: "sw3.abyssguard.online"
-    port: 8443
-    uuid: "f4826dca-0f6a-4441-9a04-ec25b016eab5"
-    flow: "xtls-rprx-vision"
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    servername: "sw3.abyssguard.online"
   - name: "NL【高速节点：https://vip.a3f.xyz】14"
     type: vless
     server: "13.141.36.136"
@@ -228,20 +202,20 @@ proxy-groups:
     proxies:
       - "♻️ 自动选择"
       - "🎯 直连模式"
-      - "节点日期：2026-12-29"
-      - "DE【高速节点：https://vip.a3f.xyz】1"
-      - "DE【高速节点：https://vip.a3f.xyz】2"
-      - "FI【高速节点：https://vip.a3f.xyz】3"
-      - "FI【高速节点：https://vip.a3f.xyz】4"
-      - "LV【高速节点：https://vip.a3f.xyz】5"
-      - "CA【高速节点：https://vip.a3f.xyz】6"
-      - "CA【高速节点：https://vip.a3f.xyz】7"
-      - "GB【高速节点：https://vip.a3f.xyz】8"
-      - "CH【高速节点：https://vip.a3f.xyz】9"
-      - "DE【高速节点：https://vip.a3f.xyz】10"
-      - "DE【高速节点：https://vip.a3f.xyz】11"
-      - "IR【高速节点：https://vip.a3f.xyz】12"
-      - "SE【高速节点：https://vip.a3f.xyz】13"
+      - "节点日期：2026-12-30"
+      - "JP【高速节点：https://vip.a3f.xyz】1"
+      - "PL【高速节点：https://vip.a3f.xyz】2"
+      - "BR【高速节点：https://vip.a3f.xyz】3"
+      - "IE【高速节点：https://vip.a3f.xyz】4"
+      - "DE【高速节点：https://vip.a3f.xyz】5"
+      - "DE【高速节点：https://vip.a3f.xyz】6"
+      - "IT【高速节点：https://vip.a3f.xyz】7"
+      - "IT【高速节点：https://vip.a3f.xyz】8"
+      - "IT【高速节点：https://vip.a3f.xyz】9"
+      - "IT【高速节点：https://vip.a3f.xyz】10"
+      - "IT【高速节点：https://vip.a3f.xyz】11"
+      - "IT【高速节点：https://vip.a3f.xyz】12"
+      - "PL【高速节点：https://vip.a3f.xyz】13"
       - "NL【高速节点：https://vip.a3f.xyz】14"
       - "KZ【高速节点：https://vip.a3f.xyz】15"
       - "PL【高速节点：https://vip.a3f.xyz】16"
@@ -252,20 +226,20 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - "节点日期：2026-12-29"
-      - "DE【高速节点：https://vip.a3f.xyz】1"
-      - "DE【高速节点：https://vip.a3f.xyz】2"
-      - "FI【高速节点：https://vip.a3f.xyz】3"
-      - "FI【高速节点：https://vip.a3f.xyz】4"
-      - "LV【高速节点：https://vip.a3f.xyz】5"
-      - "CA【高速节点：https://vip.a3f.xyz】6"
-      - "CA【高速节点：https://vip.a3f.xyz】7"
-      - "GB【高速节点：https://vip.a3f.xyz】8"
-      - "CH【高速节点：https://vip.a3f.xyz】9"
-      - "DE【高速节点：https://vip.a3f.xyz】10"
-      - "DE【高速节点：https://vip.a3f.xyz】11"
-      - "IR【高速节点：https://vip.a3f.xyz】12"
-      - "SE【高速节点：https://vip.a3f.xyz】13"
+      - "节点日期：2026-12-30"
+      - "JP【高速节点：https://vip.a3f.xyz】1"
+      - "PL【高速节点：https://vip.a3f.xyz】2"
+      - "BR【高速节点：https://vip.a3f.xyz】3"
+      - "IE【高速节点：https://vip.a3f.xyz】4"
+      - "DE【高速节点：https://vip.a3f.xyz】5"
+      - "DE【高速节点：https://vip.a3f.xyz】6"
+      - "IT【高速节点：https://vip.a3f.xyz】7"
+      - "IT【高速节点：https://vip.a3f.xyz】8"
+      - "IT【高速节点：https://vip.a3f.xyz】9"
+      - "IT【高速节点：https://vip.a3f.xyz】10"
+      - "IT【高速节点：https://vip.a3f.xyz】11"
+      - "IT【高速节点：https://vip.a3f.xyz】12"
+      - "PL【高速节点：https://vip.a3f.xyz】13"
       - "NL【高速节点：https://vip.a3f.xyz】14"
       - "KZ【高速节点：https://vip.a3f.xyz】15"
       - "PL【高速节点：https://vip.a3f.xyz】16"
